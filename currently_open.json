@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-16",
+  "generated": "2026-11-23",
   "window_days": 21,
   "source_counts": {
-    "grants_total": 233,
-    "news_total": 59
+    "grants_total": 193,
+    "news_total": 71
   },
   "new_grants": [
     {
@@ -119,41 +119,78 @@
       "first_seen": "2026-11-02"
     },
     {
-      "id": "big-chemistry-2026",
-      "title": "Big Chemistry 2026",
-      "url": "https://www.nwo.nl/en/calls/big-chemistry-2026",
-      "status": "open",
-      "deadline": "2027-02-23",
+      "id": "nwa-science-communication-2027-instrument-1-pioneers",
+      "title": "NWA Science communication 2027: Instrument 1 - Pioneers",
+      "url": "https://www.nwo.nl/en/calls/nwa-science-communication-2027-instrument-1-pioneers",
+      "status": "upcoming",
+      "deadline": "2027-03-02",
       "deadline_dates": [
-        "2027-02-23",
-        "2027-02-23"
+        "2027-03-02",
+        "2027-03-02"
       ],
       "deadline_dates_labelled": [
         {
-          "date": "2027-02-23",
+          "date": "2027-03-02",
           "label": "Closing date full application",
           "context": ""
         },
         {
-          "date": "2027-02-23",
+          "date": "2027-03-02",
           "label": null,
-          "context": "Deadline application: Tuesday 23 February 2027, 14:00 CET"
+          "context": "The deadline for submitting applications is 2 March 2027, before 14:00:00 CET ."
         }
       ],
       "rolling": false,
-      "finance_type": "",
-      "programme": "Big Chemistry",
-      "budget": "€2,550,421",
-      "target_groups": "",
-      "purpose": "This call aims to bridge the gap between experimental chemistry, automation and artificial intelligence. This can be achieved, for example, through the integration of technological reaction platforms for parallel and/or serial experiments, …",
-      "who_can_apply": "Applications are to be submitted by a main applicant and, if applicable, one or more co-applicants. An application is written by a consortium in which besides the applicants, other participants can be involved as well. There are four categories of participants that can participate in a consortium: Main applicant Co-applicant(s) Cooperation partner(s) Co-funder(s) A consortium should consist of at least a main applicant and a co-funder. Only main- and co-applicants applying under this Call for proposals are eligible to receive funding. Co-applicants can be employees of: the research organisatio…",
+      "finance_type": "Collaboration with Partners",
+      "programme": "WECOM (Science communication)",
+      "budget": "",
+      "target_groups": "Collaboration with social partners",
+      "purpose": "The Pioneers instrument provides small-scale funding for the development and implementation of new and innovative science communication activities. The program serves as a testing ground where researchers can develop and test new approaches…",
+      "who_can_apply": "Applications are submitted by a main applicant on behalf of the consortium. There are three types of participants in a consortium: main applicant co-applicant(s) collaboration partner(s) A consortium must consist of at least one main applicant and one collaboration partner. In this Call for proposals, NWO distinguishes between three categories of organisations where a main or co-applicant may be employed: Category A: Research organisations Category B: Other research organisations Category C: Museums that are member of the museum association For more information about the categories and the req…",
       "details_published": true,
       "restrictions": {
         "invited_only": false,
         "note": ""
       },
       "prerequisites": [],
-      "first_seen": "2026-10-26"
+      "first_seen": "2026-11-23"
+    },
+    {
+      "id": "nwa-science-communication-2027-instrument-2-strengthening-and-embedding",
+      "title": "NWA Science Communication 2027: Instrument 2 – Strengthening and Embedding",
+      "url": "https://www.nwo.nl/en/calls/nwa-science-communication-2027-instrument-2-strengthening-and-embedding",
+      "status": "upcoming",
+      "deadline": "2027-03-02",
+      "deadline_dates": [
+        "2027-03-02",
+        "2027-03-02"
+      ],
+      "deadline_dates_labelled": [
+        {
+          "date": "2027-03-02",
+          "label": "Closing date full application",
+          "context": ""
+        },
+        {
+          "date": "2027-03-02",
+          "label": null,
+          "context": "The deadline for submitting applications is 2 March 2027, by 14:00:00 CET ."
+        }
+      ],
+      "rolling": false,
+      "finance_type": "Collaboration with Partners",
+      "programme": "WECOM (Science communication)",
+      "budget": "",
+      "target_groups": "Interdisciplinary Collaboration Collaboration with social partners",
+      "purpose": "The instrument Strengthening and Embedding focuses on the further development of science communication projects that have previously been funded under the NWA Science Communication call. The aim is to strengthen, professionalise and embed e…",
+      "who_can_apply": "Applications are submitted by a main applicant on behalf of the consortium. In principle, the application must be submitted by the main applicant of an application that has been funded by NWO in previous rounds of the NWA Science Communication Instrument. There are three types of participants in a consortium: Main applicant Co-applicant(s) Collaboration partner(s) A consortium must consist of at least one main applicant and one collaboration partner. In this Call for proposals, NWO distinguishes between three categories of organisations where a main or co-applicant may be employed: Category A:…",
+      "details_published": true,
+      "restrictions": {
+        "invited_only": false,
+        "note": ""
+      },
+      "prerequisites": [],
+      "first_seen": "2026-11-23"
     },
     {
       "id": "human-capital-human-potential-digital-innovation-and-workforce-productivity",
@@ -200,17 +237,11 @@
       "status": "in_preparation",
       "deadline": "2027-05-25",
       "deadline_dates": [
-        "2027-05-25",
-        "2028-04-11"
+        "2027-05-25"
       ],
       "deadline_dates_labelled": [
         {
           "date": "2027-05-25",
-          "label": "Closing date for pre-proposals",
-          "context": ""
-        },
-        {
-          "date": "2028-04-11",
           "label": "Closing date full application",
           "context": ""
         }
@@ -279,7 +310,7 @@
       ],
       "rolling": false,
       "finance_type": "",
-      "programme": "Partnerschap NWO-LVVN",
+      "programme": "Transformatieve innovaties voor bodemvisserij",
       "budget": "€2,500,000",
       "target_groups": "",
       "purpose": "",
@@ -293,24 +324,24 @@
       "first_seen": "2026-11-09"
     },
     {
-      "id": "kic-sovereignty-over-software",
-      "title": "KIC Sovereignty over Software",
-      "url": "https://www.nwo.nl/en/calls/kic-sovereignty-over-software",
+      "id": "navigating-transitions",
+      "title": "Navigating Transitions",
+      "url": "https://www.nwo.nl/en/calls/navigating-transitions",
       "status": "in_preparation",
-      "deadline": "2027-06-22",
+      "deadline": "2027-06-17",
       "deadline_dates": [
-        "2027-06-22"
+        "2027-06-17"
       ],
       "deadline_dates_labelled": [
         {
-          "date": "2027-06-22",
+          "date": "2027-06-17",
           "label": "Closing date full application",
           "context": ""
         }
       ],
       "rolling": false,
       "finance_type": "",
-      "programme": "Soevereiniteit over Software",
+      "programme": "Navigeren in Transities",
       "budget": "€7,000,000",
       "target_groups": "",
       "purpose": "",
@@ -321,7 +352,7 @@
         "note": ""
       },
       "prerequisites": [],
-      "first_seen": "2026-11-09"
+      "first_seen": "2026-11-23"
     },
     {
       "id": "metal-power-systemic-and-societal-challenges",
@@ -342,7 +373,7 @@
       "rolling": false,
       "finance_type": "",
       "programme": "Thema 2025 - Metalpower -",
-      "budget": "€3,000,000",
+      "budget": "€2,865,000",
       "target_groups": "",
       "purpose": "",
       "who_can_apply": "",
@@ -353,6 +384,37 @@
       },
       "prerequisites": [],
       "first_seen": "2026-11-16"
+    },
+    {
+      "id": "kic-sovereignty-over-software",
+      "title": "KIC Sovereignty over Software",
+      "url": "https://www.nwo.nl/en/calls/kic-sovereignty-over-software",
+      "status": "in_preparation",
+      "deadline": "2027-09-28",
+      "deadline_dates": [
+        "2027-09-28"
+      ],
+      "deadline_dates_labelled": [
+        {
+          "date": "2027-09-28",
+          "label": "Closing date full application",
+          "context": ""
+        }
+      ],
+      "rolling": false,
+      "finance_type": "",
+      "programme": "Soevereiniteit over Software",
+      "budget": "€7,000,000",
+      "target_groups": "",
+      "purpose": "",
+      "who_can_apply": "",
+      "details_published": false,
+      "restrictions": {
+        "invited_only": false,
+        "note": ""
+      },
+      "prerequisites": [],
+      "first_seen": "2026-11-09"
     },
     {
       "id": "caribbean-research-phd-scholarships-2027",
@@ -392,6 +454,43 @@
       "first_seen": "2026-11-16"
     },
     {
+      "id": "open-technology-programme-2027",
+      "title": "Open Technology Programme 2027",
+      "url": "https://www.nwo.nl/en/calls/open-technology-programme-2027",
+      "status": "upcoming",
+      "deadline": "2027-12-10",
+      "deadline_dates": [
+        "2027-01-12",
+        "2027-12-10"
+      ],
+      "deadline_dates_labelled": [
+        {
+          "date": "2027-01-12",
+          "label": "opening (from text)",
+          "context": "Proposals may be submitted on a rolling basis from 12 January 2027 up to and including 10 December 2027 at 14:00:00 CET , or until the maximum number of proposals to be taken into "
+        },
+        {
+          "date": "2027-12-10",
+          "label": "deadline (from text)",
+          "context": "Proposals may be submitted on a rolling basis from 12 January 2027 up to and including 10 December 2027 at 14:00:00 CET , or until the maximum number of proposals to be taken into "
+        }
+      ],
+      "rolling": true,
+      "finance_type": "Curiosity Driven Research",
+      "programme": "Open Technology Programme",
+      "budget": "€25,900,000",
+      "target_groups": "Interdisciplinary Collaboration Collaboration with Industry",
+      "purpose": "The Open Technology Programme (OTP) promotes free and independent research aimed at the development and further advancement of technology with impact on people and society. The OTP has no disciplinary boundaries and provides scope for inter…",
+      "who_can_apply": "To be eligible to submit a proposal, researchers must be employed for an indefinite period (with the associated employment contract) or have a tenure track appointment at any of the following research organisations: universities as described in section 1.8, subsection 1 of the Dutch Higher Education and Research Act, or universities referred to in the Policy Rules for Universities in the Kingdom of the Netherlands; university medical centres, as described in section 1.13, subsection 1 of the Higher Education and Research Act; KNAW institutes and NWO institutes KNAW institutesNWO institutes; Ne…",
+      "details_published": true,
+      "restrictions": {
+        "invited_only": false,
+        "note": ""
+      },
+      "prerequisites": [],
+      "first_seen": "2026-11-23"
+    },
+    {
       "id": "nano-and-advanced-technologies-for-developing-diagnostic-tools-to-improve-the-detection-and-the-clinical-management-of-non-communicable-diseases",
       "title": "Nano and advanced technologies for developing Diagnostic tools to improve the detection and the clinical management of non-communicable diseases",
       "url": "https://www.nwo.nl/en/calls/nano-and-advanced-technologies-for-developing-diagnostic-tools-to-improve-the-detection-and-the-clinical-management-of-non-communicable-diseases",
@@ -417,11 +516,54 @@
   ],
   "just_opened": [
     {
+      "id": "antarctic-research-and-antarctica-insync",
+      "title": "Antarctic research and Antarctica InSync",
+      "url": "https://www.nwo.nl/en/calls/antarctic-research-and-antarctica-insync",
+      "status": "open",
+      "deadline": "2026-11-24",
+      "deadline_dates": [
+        "2026-11-24",
+        "2027-02-16",
+        "2027-02-16"
+      ],
+      "deadline_dates_labelled": [
+        {
+          "date": "2026-11-24",
+          "label": null,
+          "context": "Special deadlines: The deadline for the submission of a Pre-Award Operational Support and Planning Questionnaire (OSPQ) for planned use of the facilities of the British Antarctic S"
+        },
+        {
+          "date": "2027-02-16",
+          "label": "Closing date full application",
+          "context": ""
+        },
+        {
+          "date": "2027-02-16",
+          "label": null,
+          "context": "The deadline for the submission of proposals is Tuesday 16 February 2027, before 14:00:00 CET ."
+        }
+      ],
+      "rolling": false,
+      "finance_type": "",
+      "programme": "Netherlands Polar Programme Polair Programma",
+      "budget": "€3,200,000",
+      "target_groups": "International Collaboration",
+      "purpose": "also contributes to Antarctica InSync. Proposals should address one or more of the InSync themes and contribute to harmonised measurements, sampling and analysis. Projects need to be embedded in international research expeditions and campai…",
+      "who_can_apply": "Full, associate and assistant professors and other researchers with a comparable position may submit an application if they have a tenured position (and therefore a paid position for an indefinite period) or a tenure track agreement at one of the organisations mentioned in the Call for Proposals. Researchers with a one-year or a two-year employment contract who are expected to be offered a permanent employment contract after the initial one-year or two-year period has elapsed, are also eligible to submit a proposal. Researchers at a university of applied sciences or a TO2 institute can also ap…",
+      "details_published": true,
+      "restrictions": {
+        "invited_only": false,
+        "note": ""
+      },
+      "prerequisites": [],
+      "first_seen": "2020-01-01"
+    },
+    {
       "id": "system-perspective-on-materials-for-strategic-autonomy-in-the-energy-transition",
       "title": "System Perspective on Materials for Strategic Autonomy in the Energy Transition",
       "url": "https://www.nwo.nl/en/calls/system-perspective-on-materials-for-strategic-autonomy-in-the-energy-transition",
       "status": "open",
-      "deadline": "2026-11-16",
+      "deadline": "2026-11-24",
       "deadline_dates": [
         "2026-11-16",
         "2026-11-24",
@@ -482,7 +624,7 @@
       "title": "Scientific Meetings and Consultations 2026",
       "url": "https://www.nwo.nl/en/calls/scientific-meetings-and-consultations-2026",
       "status": "open",
-      "deadline": "2026-12-07",
+      "deadline": "2026-12-24",
       "deadline_dates": [
         "2026-01-06",
         "2026-02-27",
@@ -495,7 +637,6 @@
         "2026-09-10",
         "2026-10-29",
         "2026-11-03",
-        "2026-12-07",
         "2026-12-24"
       ],
       "deadline_dates_labelled": [
@@ -555,11 +696,6 @@
           "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
         },
         {
-          "date": "2026-12-07",
-          "label": "Upcoming submission date",
-          "context": ""
-        },
-        {
           "date": "2026-12-24",
           "label": null,
           "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
@@ -572,49 +708,6 @@
       "target_groups": "Interdisciplinary Collaboration International Collaboration Starting Researchers",
       "purpose": "NWO perceives a duty to encourage national and international knowledge networks as well as to promote all forms of monodisciplinary, interdisciplinary and transdisciplinary collaboration, along with collaboration throughout the knowledge ch…",
       "who_can_apply": "Full, associate and assistant professors, other researchers with a comparable position, postdocs, and PhD candidates may submit an application if they have a paid position, for at least until the meeting or consultation for which funding is requested, at one of the following organisations (see extra conditions in section 3.1 of the Call for proposals): Universities as referred to in Article 1.8(1) of the Higher Education and Scientific Research Act and universities listed in the Policy Rules for Universities in the Kingdom of the Netherlands University medical centres, by which is meant teachi…",
-      "details_published": true,
-      "restrictions": {
-        "invited_only": false,
-        "note": ""
-      },
-      "prerequisites": [],
-      "first_seen": "2020-01-01"
-    },
-    {
-      "id": "venture-challenge-spring-2027",
-      "title": "Venture Challenge Spring 2027",
-      "url": "https://www.nwo.nl/en/calls/venture-challenge-spring-2027",
-      "status": "open",
-      "deadline": "2026-12-10",
-      "deadline_dates": [
-        "2026-10-20",
-        "2026-12-10",
-        "2026-12-10"
-      ],
-      "deadline_dates_labelled": [
-        {
-          "date": "2026-10-20",
-          "label": null,
-          "context": "Registration for the spring edition opens 20 October 2026 and closes on 10 December 2026 14:00:00 CET."
-        },
-        {
-          "date": "2026-12-10",
-          "label": "Closing date full application",
-          "context": ""
-        },
-        {
-          "date": "2026-12-10",
-          "label": null,
-          "context": "Registration for the spring edition opens 20 October 2026 and closes on 10 December 2026 14:00:00 CET."
-        }
-      ],
-      "rolling": false,
-      "finance_type": "Collaboration with Partners",
-      "programme": "Venture Challenge",
-      "budget": "€100,000",
-      "target_groups": "Knowledge Utilisation",
-      "purpose": "Many scientific findings never reach the market. Researchers often do not have the experience and knowledge needed to set up a commercial organization and to come to a market-ready product or service. It is usually too early for private inv…",
-      "who_can_apply": "The Venture Challenge is intended for teams of at least three and a maximum of four people who are planning to bring a product or service in the field of life sciences & health to the market as a new start-up. The product or service is based on a new technological discovery or a new application of existing technology, grounded in scientific research. More specifically, it concerns a new therapy or medicine, diagnostics, medical device or a technology for improving existing - or accelerating the development of new - therapies or medicines. The team consists of the person who made the scientific…",
       "details_published": true,
       "restrictions": {
         "invited_only": false,
@@ -673,34 +766,46 @@
       "first_seen": "2020-01-01"
     },
     {
-      "id": "phds-in-the-humanities-2027",
-      "title": "PhDs in the Humanities 2027",
-      "url": "https://www.nwo.nl/en/calls/phds-in-the-humanities-2027",
-      "status": "open",
-      "deadline": "2027-02-16",
+      "id": "large-scale-research-infrastructure-lsri-national-roadmap-consortia-2026",
+      "title": "Large-scale Research Infrastructure (LSRI) – National Roadmap Consortia 2026",
+      "url": "https://www.nwo.nl/en/calls/large-scale-research-infrastructure-lsri-national-roadmap-consortia-2026",
+      "status": "upcoming",
+      "deadline": "2027-02-11",
       "deadline_dates": [
-        "2027-02-16",
-        "2027-02-16"
+        "2027-02-11",
+        "2027-02-11",
+        "2027-06-01",
+        "2027-06-01"
       ],
       "deadline_dates_labelled": [
         {
-          "date": "2027-02-16",
+          "date": "2027-02-11",
+          "label": "Closing date for letter of intent",
+          "context": ""
+        },
+        {
+          "date": "2027-02-11",
+          "label": null,
+          "context": "Deadline for statements of intent, including required attachments: 11 February 2027, before 14:00 CET Deadline for applications, including required attachments: 1 June 2027, before"
+        },
+        {
+          "date": "2027-06-01",
           "label": "Closing date full application",
           "context": ""
         },
         {
-          "date": "2027-02-16",
+          "date": "2027-06-01",
           "label": null,
-          "context": "The deadline for submitting an application is 16 February 2027 14:00."
+          "context": "Deadline for statements of intent, including required attachments: 11 February 2027, before 14:00 CET Deadline for applications, including required attachments: 1 June 2027, before"
         }
       ],
       "rolling": false,
-      "finance_type": "",
-      "programme": "PhDs in the Humanities",
-      "budget": "€5,173,000",
-      "target_groups": "Starting Researchers",
-      "purpose": "The aim of the PhDs in the Humanities programme is to enable talented researchers to conduct independent PhD research. Prospective PhD candidates are referred to as ‘the candidate’ in this Call for proposals.",
-      "who_can_apply": "PhDs in the Humanities offers talented researchers a paid PhD position.",
+      "finance_type": "Infrastructure",
+      "programme": "National Roadmap for Large-Scale Research Infrastructure",
+      "budget": "€100,000,000",
+      "target_groups": "",
+      "purpose": "Through this call, NWO aims to realise and make available high-quality large-scale research infrastructures (LSRIs) that are of the utmost importance to the Dutch research community, thereby enabling scientific advancement and innovation.",
+      "who_can_apply": "Grant applications can only be submitted by consortia with consent of one or more of the nine Roadmap Groups defined in the Roadmap LSRI 2026. A main applicant submits the statement of intent and the proposal on behalf of the consortium. There are four possible categories of participants within a consortium: Main applicant; Co-applicant(s); Co-funder(s) (optional); Cooperation partner(s) (optional). Main applicants are employed by one of the following institutes: Universities established in the Kingdom of the Netherlands; University medical centres; NWO and KNAW institutes; the Netherlands Can…",
       "details_published": true,
       "restrictions": {
         "invited_only": false,
@@ -747,6 +852,80 @@
       "first_seen": "2020-01-01"
     },
     {
+      "id": "big-chemistry-2026",
+      "title": "Big Chemistry 2026",
+      "url": "https://www.nwo.nl/en/calls/big-chemistry-2026",
+      "status": "open",
+      "deadline": "2027-02-23",
+      "deadline_dates": [
+        "2027-02-23",
+        "2027-02-23"
+      ],
+      "deadline_dates_labelled": [
+        {
+          "date": "2027-02-23",
+          "label": "Closing date full application",
+          "context": ""
+        },
+        {
+          "date": "2027-02-23",
+          "label": null,
+          "context": "Deadline application: Tuesday 23 February 2027, 14:00 CET"
+        }
+      ],
+      "rolling": false,
+      "finance_type": "",
+      "programme": "Big Chemistry",
+      "budget": "€2,550,421",
+      "target_groups": "",
+      "purpose": "This call aims to bridge the gap between experimental chemistry, automation and artificial intelligence. This can be achieved, for example, through the integration of technological reaction platforms for parallel and/or serial experiments, …",
+      "who_can_apply": "Applications are to be submitted by a main applicant and, if applicable, one or more co-applicants. An application is written by a consortium in which besides the applicants, other participants can be involved as well. There are four categories of participants that can participate in a consortium: Main applicant Co-applicant(s) Cooperation partner(s) Co-funder(s) A consortium should consist of at least a main applicant and a co-funder. Only main- and co-applicants applying under this Call for proposals are eligible to receive funding. Co-applicants can be employees of: the research organisatio…",
+      "details_published": true,
+      "restrictions": {
+        "invited_only": false,
+        "note": ""
+      },
+      "prerequisites": [],
+      "first_seen": "2026-10-26"
+    },
+    {
+      "id": "gravitation-2027-frontier-research-for-consortia",
+      "title": "Gravitation 2027 - Frontier research for consortia",
+      "url": "https://www.nwo.nl/en/calls/gravitation-2027-frontier-research-for-consortia",
+      "status": "open",
+      "deadline": "2027-03-30",
+      "deadline_dates": [
+        "2027-03-30",
+        "2027-03-30"
+      ],
+      "deadline_dates_labelled": [
+        {
+          "date": "2027-03-30",
+          "label": "Closing date full application",
+          "context": ""
+        },
+        {
+          "date": "2027-03-30",
+          "label": null,
+          "context": "The deadline for submitting the proposals is 30 March 2027, before 14:00:00 CET ."
+        }
+      ],
+      "rolling": false,
+      "finance_type": "Curiosity Driven Research",
+      "programme": "Gravitation Zwaartekracht 2.0",
+      "budget": "€159,250,000",
+      "target_groups": "Interdisciplinary Collaboration",
+      "purpose": "The Gravitation programme brings together researchers from one or more disciplines into consortia capable of positioning themselves at the global forefront of their respective research fields.",
+      "who_can_apply": "Only the Executive Boards of universities based in the Kingdom of the Netherlands —as the primary recipients of funding from the Ministry of Education, Culture and Science (OCW) (first stream funding)— may submit proposals to NWO under this programme. Each Executive Board may submit a maximum of four proposals. The technical submission via ISAAC must be carried out by the consortium coordinator. The coordinator serves as the primary point of contact for the proposal and, together with up to five other ‘principal investigators’ (PIs), forms the consortium’s scientific leadership. In this Call f…",
+      "details_published": true,
+      "restrictions": {
+        "invited_only": false,
+        "note": ""
+      },
+      "prerequisites": [],
+      "first_seen": "2020-01-01"
+    },
+    {
       "id": "kic-mobile-and-modular-imaging-technology-for-a-healthy-and-safe-society",
       "title": "KIC - Mobile and Modular Imaging Technology for a Healthy and Safe Society",
       "url": "https://www.nwo.nl/en/calls/kic-mobile-and-modular-imaging-technology-for-a-healthy-and-safe-society",
@@ -776,7 +955,7 @@
       ],
       "rolling": false,
       "finance_type": "Collaboration with Partners",
-      "programme": "KIC 2024-2027 Mobiele en modulaire beeldvormende technologie voor een gezonde en veilige samenleving",
+      "programme": "KIC 2024-2027 Mobile and modular imaging technology for a healthy and safe society",
       "budget": "€7,000,000",
       "target_groups": "Interdisciplinary Collaboration Collaboration with social partners Applied Sciences Research Collaboration with Industry Knowledge Utilisation",
       "purpose": "​​ The main objective of this call for proposals is to develop, validate and demonstrate compact, portable and modular imaging systems. For example, in primary care, home environments, ambulances, mission areas (defence), drones or security…",
@@ -792,6 +971,83 @@
   ],
   "recent_news": [
     {
+      "title": "Pre-announcement: New round of Open Technology Programme 2027",
+      "url": "https://www.nwo.nl/en/news/pre-announcement-new-round-of-open-technology-programme-2027",
+      "date": "2026-11-23",
+      "summary": "On January 12, 2027, NWO opens the call for the Open Technology Programme (OTP) 2027. The Open Technology Programme...",
+      "pre_announcement": true
+    },
+    {
+      "title": "From Idea to Impact: Six Projects Receive Funding Through the Open Technology Programme",
+      "url": "https://www.nwo.nl/en/news/from-idea-to-impact-six-projects-receive-funding-through-the-open-technology-programme",
+      "date": "2026-11-23",
+      "summary": "New grants from NWO’s Open Technology Programme (OTP) are enabling pioneering research that could fundamentally...",
+      "pre_announcement": false
+    },
+    {
+      "title": "Consortium receives funding for research into innovative Generation IV nuclear reactors",
+      "url": "https://www.nwo.nl/en/news/consortium-receives-funding-for-research-into-innovative-generation-iv-nuclear-reactors",
+      "date": "2026-11-23",
+      "summary": "The consortium is to receive 6,119,050 euros in funding from the National Nuclear Energy Research Programme. Co-funders...",
+      "pre_announcement": false
+    },
+    {
+      "title": "European research funders and performers come together in Amsterdam to discuss Dual Use and defence-related research",
+      "url": "https://www.nwo.nl/en/news/european-research-funders-and-performers-come-together-in-amsterdam-to-discuss-dual-use-and-defence-related-research",
+      "date": "2026-11-21",
+      "summary": "Science Europe, NWO and the Research Foundation Flanders (FWO) jointly organised the 2026 edition of the High Level...",
+      "pre_announcement": false
+    },
+    {
+      "title": "Pre-announcement: Get ready to think outside the box with Open Mind 2027",
+      "url": "https://www.nwo.nl/en/news/pre-announcement-get-ready-to-think-outside-the-box-with-open-mind-2027",
+      "date": "2026-11-19",
+      "summary": "Do you have an original, creative, and unconventional research idea in the field of technology development? Are you...",
+      "pre_announcement": true
+    },
+    {
+      "title": "NWO assigns nineteen computing time applications on the National Computer Facilities (Jul-Oct 2026)",
+      "url": "https://www.nwo.nl/en/news/nwo-assigns-nineteen-computing-time-applications-on-the-national-computer-facilities-jul-oct-2026",
+      "date": "2026-11-19",
+      "summary": "The advanced national computer facilities are used for technical-scientific research in which major computational...",
+      "pre_announcement": false
+    },
+    {
+      "title": "EUP OHAMR call for proposals to advance research on AMR transmission now open",
+      "url": "https://www.nwo.nl/en/news/eup-ohamr-call-for-proposals-to-advance-research-on-amr-transmission-now-open",
+      "date": "2026-11-19",
+      "summary": "With an estimated total budget of € 31 million, the European partnership OHAMR Joint Transnational Call 2027 brings...",
+      "pre_announcement": false
+    },
+    {
+      "title": "Five grants awarded for research into optomechatronic technologies",
+      "url": "https://www.nwo.nl/en/news/five-grants-awarded-for-research-into-optomechatronic-technologies",
+      "date": "2026-11-18",
+      "summary": "To remain a frontrunner in the field of complex high-tech equipment, research and innovation are of great importance to...",
+      "pre_announcement": false
+    },
+    {
+      "title": "Four projects receive funding for reducing critical raw materials use",
+      "url": "https://www.nwo.nl/en/news/four-projects-receive-funding-for-reducing-critical-raw-materials-use",
+      "date": "2026-11-18",
+      "summary": "Under the KIC call ‘Reducing the use of critical raw materials in the energy transition’, four projects have been...",
+      "pre_announcement": false
+    },
+    {
+      "title": "ERA4Health call on the use of nanotechnology for diagnostics in non-communicable diseases now open",
+      "url": "https://www.nwo.nl/en/news/era4health-call-on-the-use-of-nanotechnology-for-diagnostics-in-non-communicable-diseases-now-open",
+      "date": "2026-11-17",
+      "summary": "A new call within the European ERA4Health partnership is now open for applications. ‘Nano and advanced technologies for...",
+      "pre_announcement": false
+    },
+    {
+      "title": "160 million euros available for research consortia via the Gravitation programme",
+      "url": "https://www.nwo.nl/en/news/160-million-euros-available-for-research-consortia-via-the-gravitation-programme",
+      "date": "2026-11-17",
+      "summary": "The seventh funding round under the Gravitation programme is now open. This once again gives consortia the opportunity...",
+      "pre_announcement": false
+    },
+    {
       "title": "Call open: 3,6 million euros available for Earth observation and planetary research",
       "url": "https://www.nwo.nl/en/news/call-open-36-million-euros-available-for-earth-observation-and-planetary-research",
       "date": "2026-11-16",
@@ -803,6 +1059,13 @@
       "url": "https://www.nwo.nl/en/news/nwo-magazine-onderzoek-how-can-we-bring-blind-spots-to-light",
       "date": "2026-11-16",
       "summary": "Who and what do we overlook in science? Science aims to explore a wide range of subjects and perspectives, yet not...",
+      "pre_announcement": false
+    },
+    {
+      "title": "Call open: Transforming the Health and Care Workforce in health and social care",
+      "url": "https://www.nwo.nl/en/news/call-open-transforming-the-health-and-care-workforce-in-health-and-social-care",
+      "date": "2026-11-16",
+      "summary": "The Transforming the Health and Care Workforce for Sustainable and Resilient Systems (JTC 2027) Call for Proposals...",
       "pre_announcement": false
     },
     {
@@ -916,301 +1179,9 @@
       "date": "2026-11-02",
       "summary": "Researchers affiliated with research institutions in the Netherlands can publish free of charge through Open Research...",
       "pre_announcement": false
-    },
-    {
-      "title": "Positive mid-term evaluation of the Faculty of Impact",
-      "url": "https://www.nwo.nl/en/news/positive-mid-term-evaluation-of-the-faculty-of-impact",
-      "date": "2026-10-30",
-      "summary": "The Faculty of Impact (FoI) helps researchers to develop entrepreneurial skills and set up their own business or non...",
-      "pre_announcement": false
-    },
-    {
-      "title": "NWA strengthens the connection between science and society",
-      "url": "https://www.nwo.nl/en/news/nwa-strengthens-the-connection-between-science-and-society",
-      "date": "2026-10-28",
-      "summary": "The Dutch Research Agenda (NWA) emerged in response to questions from citizens about the world and the societal...",
-      "pre_announcement": false
-    },
-    {
-      "title": "New opportunities for innovation: six projects receive funding within the Open Technology Programme",
-      "url": "https://www.nwo.nl/en/news/new-opportunities-for-innovation-six-projects-receive-funding-within-the-open-technology-programme",
-      "date": "2026-10-26",
-      "summary": "New grants from NWO’s Open Technology Programme (OTP) are enabling pioneering research that could fundamentally...",
-      "pre_announcement": false
-    },
-    {
-      "title": "Call open: System Perspective on Materials for Strategic Autonomy in the Energy Transition",
-      "url": "https://www.nwo.nl/en/news/call-open-system-perspective-on-materials-for-strategic-autonomy-in-the-energy-transition",
-      "date": "2026-10-26",
-      "summary": "The call ‘System Perspective on Materials for Strategic Autonomy in the Energy Transition’ from the Dutch Research...",
-      "pre_announcement": false
-    },
-    {
-      "title": "Grants for seventeen innovative research projects in the Open Competition Domain Science-M programme",
-      "url": "https://www.nwo.nl/en/news/grants-for-seventeen-innovative-research-projects-in-the-open-competition-domain-science-m-programme",
-      "date": "2026-10-26",
-      "summary": "The NWO Science Board has approved seventeen grant applications in the Open Competition Domain Science-M programme. The...",
-      "pre_announcement": false
     }
   ],
   "currently_open": [
-    {
-      "id": "system-perspective-on-materials-for-strategic-autonomy-in-the-energy-transition",
-      "title": "System Perspective on Materials for Strategic Autonomy in the Energy Transition",
-      "url": "https://www.nwo.nl/en/calls/system-perspective-on-materials-for-strategic-autonomy-in-the-energy-transition",
-      "status": "open",
-      "deadline": "2026-11-16",
-      "deadline_dates": [
-        "2026-11-16",
-        "2026-11-24",
-        "2027-01-12",
-        "2027-03-16",
-        "2027-04-13",
-        "2027-04-13"
-      ],
-      "deadline_dates_labelled": [
-        {
-          "date": "2026-11-16",
-          "label": null,
-          "context": "Meetings: The deadline for signing up for the collaborative workshops is 16 November 2026, by 14:00:00 CEST ."
-        },
-        {
-          "date": "2026-11-24",
-          "label": null,
-          "context": "The collaborative workshops take place on 24 November 2026 and 12 January 2027 (mandatory)."
-        },
-        {
-          "date": "2027-01-12",
-          "label": null,
-          "context": "The collaborative workshops take place on 24 November 2026 and 12 January 2027 (mandatory)."
-        },
-        {
-          "date": "2027-03-16",
-          "label": null,
-          "context": "Deadlines: The deadline for submitting a request for assessment of organisations based in the Netherlands or foreign organisations is 16 March 2027, by 14:00:00 CEST ."
-        },
-        {
-          "date": "2027-04-13",
-          "label": "Closing date full application",
-          "context": ""
-        },
-        {
-          "date": "2027-04-13",
-          "label": null,
-          "context": "The deadline for submitting applications is 13 April 2027, by 14:00:00 CEST ."
-        }
-      ],
-      "rolling": false,
-      "finance_type": "Collaboration with Partners",
-      "programme": "System perspective on materials for strategic autonomy in the energy transition",
-      "budget": "€3,343,000",
-      "target_groups": "Collaboration with Industry Collaboration with social partners Applied Sciences Research",
-      "purpose": "The Dutch energy transition relies heavily on a broad range of materials. Increasing uncertainties related to availability, technical applicability and circular use, as well as international dependencies and global competition require new, …",
-      "who_can_apply": "Applications within this Call for Proposals must be submitted by a main applicant on behalf of a consortium. Within the consortium, four categories of participants are distinguished: Main applicant Co-applicant(s) Collaboration partner(s) Co-funder(s) (optional) The consortium must consist of at least one main applicant, one co-applicant, and one collaboration partner.",
-      "details_published": true,
-      "restrictions": {
-        "invited_only": false,
-        "note": ""
-      },
-      "prerequisites": [],
-      "first_seen": "2020-01-01"
-    },
-    {
-      "id": "tulip-fund",
-      "title": "Tulip Fund",
-      "url": "https://www.nwo.nl/en/calls/tulip-fund",
-      "status": "open",
-      "deadline": "2026-11-17",
-      "deadline_dates": [
-        "2026-03-31",
-        "2026-11-17",
-        "2026-11-17"
-      ],
-      "deadline_dates_labelled": [
-        {
-          "date": "2026-03-31",
-          "label": null,
-          "context": "The deadline for submitting nominations was 31 March 2026 (first round of submissions)."
-        },
-        {
-          "date": "2026-11-17",
-          "label": "Closing date full application",
-          "context": ""
-        },
-        {
-          "date": "2026-11-17",
-          "label": null,
-          "context": "The deadline for submitting nominations in the second round of submissions is 17 November 2026, 14:00 CEST ."
-        }
-      ],
-      "rolling": true,
-      "finance_type": "",
-      "programme": "Tulip Fund",
-      "budget": "€16,019,500",
-      "target_groups": "",
-      "purpose": "The objective of this fund is to enable research organisations to recruit top researchers and top talents from abroad who want to continue their research in the Netherlands due to growing threats to academic freedom. This will both boost an…",
-      "who_can_apply": "Each of the research organisations in the Netherlands listed below may nominate a maximum of two candidates for each position via their board, for funding amounts of up to €1,000,000: public and private universities and the Open University; university medical centres; NWOi on behalf of NWO institutes (jointly); KNAW on behalf of institutes affiliated with KNAW (jointly). Each of the research organisations listed below may nominate a maximum of one candidate for each position via their board, for funding amounts of up to €1,000,000: Netherlands Cancer Institute; NCB Naturalis (Naturalis Biodive…",
-      "details_published": true,
-      "restrictions": {
-        "invited_only": false,
-        "note": ""
-      },
-      "prerequisites": [],
-      "first_seen": "2020-01-01"
-    },
-    {
-      "id": "kic-innovative-early-diagnostics-of-digestive-diseases",
-      "title": "KIC - Innovative early diagnostics of Digestive Diseases",
-      "url": "https://www.nwo.nl/en/calls/kic-innovative-early-diagnostics-of-digestive-diseases",
-      "status": "open",
-      "deadline": "2026-11-17",
-      "deadline_dates": [
-        "2026-11-17",
-        "2026-11-17",
-        "2027-03-30",
-        "2027-03-30"
-      ],
-      "deadline_dates_labelled": [
-        {
-          "date": "2026-11-17",
-          "label": "Closing date for letter of intent",
-          "context": ""
-        },
-        {
-          "date": "2026-11-17",
-          "label": null,
-          "context": "The deadline for submitting the mandatory statement of intent is 17 November 2026, before 14:00:00 CEST."
-        },
-        {
-          "date": "2027-03-30",
-          "label": "Closing date full application",
-          "context": ""
-        },
-        {
-          "date": "2027-03-30",
-          "label": null,
-          "context": "The deadline for submitting full proposals is 30 March 2027, before 14:00:00 CEST."
-        }
-      ],
-      "rolling": false,
-      "finance_type": "Collaboration with Partners",
-      "programme": "Innovative early diagnostics of digestive diseases",
-      "budget": "€1,500,000",
-      "target_groups": "Interdisciplinary Collaboration Collaboration with Industry",
-      "purpose": "Gastrointestinal (GI) diseases are among the top three causes of death in the Netherlands and account for approximately 10 per cent of total mortality. The impact of gastrointestinal diseases – a heterogeneous group comprising more than two…",
-      "who_can_apply": "Proposals are to be submitted by the main applicant and one or more co-applicants on behalf of the consortium. An application is prepared by a consortium, which includes the applicants and other participants. There are four categories of participants within a consortium: main applicant co-applicant(s) co-funder(s) cooperation partner(s) A consortium must comprise at least a main applicant, a co-applicant and two co-funders, as well as an expert by experience or a representative of a patients’ organisation, possibly supplemented by one or more cooperation partners.",
-      "details_published": true,
-      "restrictions": {
-        "invited_only": false,
-        "note": ""
-      },
-      "prerequisites": [],
-      "first_seen": "2020-01-01"
-    },
-    {
-      "id": "driving-urban-transitions-call-2026",
-      "title": "Driving Urban Transitions Call 2026​",
-      "url": "https://www.nwo.nl/en/calls/driving-urban-transitions-call-2026",
-      "status": "open",
-      "deadline": "2026-11-17",
-      "deadline_dates": [
-        "2026-11-17",
-        "2026-11-17",
-        "2027-04-15",
-        "2027-04-15"
-      ],
-      "deadline_dates_labelled": [
-        {
-          "date": "2026-11-17",
-          "label": "Closing date for pre-proposals",
-          "context": ""
-        },
-        {
-          "date": "2026-11-17",
-          "label": null,
-          "context": "The submission deadline for pre-proposals is 17 November 2026, at 13:00 CET."
-        },
-        {
-          "date": "2027-04-15",
-          "label": "Closing date full application",
-          "context": ""
-        },
-        {
-          "date": "2027-04-15",
-          "label": null,
-          "context": "The submission deadline for full proposals is 15 April 2027, at 13:00 CEST."
-        }
-      ],
-      "rolling": false,
-      "finance_type": "Collaboration with Partners",
-      "programme": "Driving Urban Transitions to a sustainable future (DUT) European Partnerships Driving Urban Transitions to a sustainable future (DUT)",
-      "budget": "",
-      "target_groups": "Collaboration with social partners International Collaboration Applied Sciences Research Interdisciplinary Collaboration",
-      "purpose": "Many of today’s and tomorrow’s complex challenges must be tackled in cities and by urban communities. Urban areas are the places where change is needed to secure a sustainable future. The aim of this call is therefore to support transnation…",
-      "who_can_apply": "This call is open to transnational consortia of at least three partners requesting funding from three participating countries. At least two of these must be EU Member States or associated countries. Organisations which are not eligible for funding from a participating funder may join a consortium as self-funded partners, in addition to the minimum composition of the consortium. On the DUT Partnership website, you can find a list of participating countries and search for partners using the matchmaking platform. Researchers from universities and other knowledge organisations in the Kingdom of th…",
-      "details_published": true,
-      "restrictions": {
-        "invited_only": false,
-        "note": ""
-      },
-      "prerequisites": [],
-      "first_seen": "2020-01-01"
-    },
-    {
-      "id": "ssh-open-competition-expand-2026",
-      "title": "SSH Open Competition Expand 2026",
-      "url": "https://www.nwo.nl/en/calls/ssh-open-competition-expand-2026",
-      "status": "open",
-      "deadline": "2026-11-17",
-      "deadline_dates": [
-        "2026-11-17",
-        "2026-11-17",
-        "2027-05-27",
-        "2027-06-10",
-        "2027-06-10"
-      ],
-      "deadline_dates_labelled": [
-        {
-          "date": "2026-11-17",
-          "label": "Closing date for pre-proposals",
-          "context": ""
-        },
-        {
-          "date": "2026-11-17",
-          "label": null,
-          "context": "The set deadlines are as follows: Pre-proposals: 17 November 2026, 14:00:00 CET Assessment foreign organisations: 27 May 2027, 14:00:00 CEST (if applicable) Full proposals: 10 June"
-        },
-        {
-          "date": "2027-05-27",
-          "label": null,
-          "context": "The set deadlines are as follows: Pre-proposals: 17 November 2026, 14:00:00 CET Assessment foreign organisations: 27 May 2027, 14:00:00 CEST (if applicable) Full proposals: 10 June"
-        },
-        {
-          "date": "2027-06-10",
-          "label": "Closing date full application",
-          "context": ""
-        },
-        {
-          "date": "2027-06-10",
-          "label": null,
-          "context": "The set deadlines are as follows: Pre-proposals: 17 November 2026, 14:00:00 CET Assessment foreign organisations: 27 May 2027, 14:00:00 CEST (if applicable) Full proposals: 10 June"
-        }
-      ],
-      "rolling": false,
-      "finance_type": "Curiosity Driven Research",
-      "programme": "Open Competition SSH Expand",
-      "budget": "€40,000,000",
-      "target_groups": "",
-      "purpose": "The SSH Open Competition Expand funds innovative, curiosity-driven research into research questions of a primarily social sciences and/or humanities nature, without any thematic restrictions. There must be a clear research question, a convi…",
-      "who_can_apply": "Expand is intended for researchers who wish to carry out a large-scale research project that makes a substantial contribution to the development of knowledge within the social sciences and humanities. Central to the application is a clear and relevant research question, elaborated in an innovative and potentially groundbreaking research proposal. The research design, methodology, expertise, and resources are fitting to the project’s ambition and enable the research questions to be answered in a convincing and feasible manner. Applicants must hold a PhD and have a permanent or tenure-track appo…",
-      "details_published": true,
-      "restrictions": {
-        "invited_only": false,
-        "note": ""
-      },
-      "prerequisites": [],
-      "first_seen": "2020-01-01"
-    },
     {
       "id": "perspectief-round-2026-2027",
       "title": "Perspectief round 2026-2027",
@@ -1304,21 +1275,15 @@
       "status": "open",
       "deadline": "2026-11-24",
       "deadline_dates": [
-        "2026-10-29",
         "2026-11-24",
         "2027-02-16",
         "2027-02-16"
       ],
       "deadline_dates_labelled": [
         {
-          "date": "2026-10-29",
-          "label": null,
-          "context": "The next Call for Transnational Access (CTA) closes Thursday 29 October 2026 at 16:00 CET."
-        },
-        {
           "date": "2026-11-24",
           "label": null,
-          "context": "The deadline for the submission of a Pre-Award Operational Support and Planning Questionnaire (OSPQ) for planned use of the facilities of the British Antarctic Survey and the Dutch"
+          "context": "Special deadlines: The deadline for the submission of a Pre-Award Operational Support and Planning Questionnaire (OSPQ) for planned use of the facilities of the British Antarctic S"
         },
         {
           "date": "2027-02-16",
@@ -1338,6 +1303,67 @@
       "target_groups": "International Collaboration",
       "purpose": "also contributes to Antarctica InSync. Proposals should address one or more of the InSync themes and contribute to harmonised measurements, sampling and analysis. Projects need to be embedded in international research expeditions and campai…",
       "who_can_apply": "Full, associate and assistant professors and other researchers with a comparable position may submit an application if they have a tenured position (and therefore a paid position for an indefinite period) or a tenure track agreement at one of the organisations mentioned in the Call for Proposals. Researchers with a one-year or a two-year employment contract who are expected to be offered a permanent employment contract after the initial one-year or two-year period has elapsed, are also eligible to submit a proposal. Researchers at a university of applied sciences or a TO2 institute can also ap…",
+      "details_published": true,
+      "restrictions": {
+        "invited_only": false,
+        "note": ""
+      },
+      "prerequisites": [],
+      "first_seen": "2020-01-01"
+    },
+    {
+      "id": "system-perspective-on-materials-for-strategic-autonomy-in-the-energy-transition",
+      "title": "System Perspective on Materials for Strategic Autonomy in the Energy Transition",
+      "url": "https://www.nwo.nl/en/calls/system-perspective-on-materials-for-strategic-autonomy-in-the-energy-transition",
+      "status": "open",
+      "deadline": "2026-11-24",
+      "deadline_dates": [
+        "2026-11-16",
+        "2026-11-24",
+        "2027-01-12",
+        "2027-03-16",
+        "2027-04-13",
+        "2027-04-13"
+      ],
+      "deadline_dates_labelled": [
+        {
+          "date": "2026-11-16",
+          "label": null,
+          "context": "Meetings: The deadline for signing up for the collaborative workshops is 16 November 2026, by 14:00:00 CEST ."
+        },
+        {
+          "date": "2026-11-24",
+          "label": null,
+          "context": "The collaborative workshops take place on 24 November 2026 and 12 January 2027 (mandatory)."
+        },
+        {
+          "date": "2027-01-12",
+          "label": null,
+          "context": "The collaborative workshops take place on 24 November 2026 and 12 January 2027 (mandatory)."
+        },
+        {
+          "date": "2027-03-16",
+          "label": null,
+          "context": "Deadlines: The deadline for submitting a request for assessment of organisations based in the Netherlands or foreign organisations is 16 March 2027, by 14:00:00 CEST ."
+        },
+        {
+          "date": "2027-04-13",
+          "label": "Closing date full application",
+          "context": ""
+        },
+        {
+          "date": "2027-04-13",
+          "label": null,
+          "context": "The deadline for submitting applications is 13 April 2027, by 14:00:00 CEST ."
+        }
+      ],
+      "rolling": false,
+      "finance_type": "Collaboration with Partners",
+      "programme": "System perspective on materials for strategic autonomy in the energy transition",
+      "budget": "€3,343,000",
+      "target_groups": "Collaboration with Industry Collaboration with social partners Applied Sciences Research",
+      "purpose": "The Dutch energy transition relies heavily on a broad range of materials. Increasing uncertainties related to availability, technical applicability and circular use, as well as international dependencies and global competition require new, …",
+      "who_can_apply": "Applications within this Call for Proposals must be submitted by a main applicant on behalf of a consortium. Within the consortium, four categories of participants are distinguished: Main applicant Co-applicant(s) Collaboration partner(s) Co-funder(s) (optional) The consortium must consist of at least one main applicant, one co-applicant, and one collaboration partner.",
       "details_published": true,
       "restrictions": {
         "invited_only": false,
@@ -1375,109 +1401,6 @@
       "target_groups": "International Collaboration Starting Researchers",
       "purpose": "International research experience is often essential for building up one’s scientific career. Rubicon offers talented researchers who have completed their doctorates in the past year the chance to gain experience at a research institution o…",
       "who_can_apply": "Postgraduates who are currently engaged in doctoral research or who have been awarded a doctorate in the twelve months preceding the relevant deadline can submit a proposal. Applicants who are still engaged in doctoral research may apply only if their supervisor provides a written declaration approving their thesis. Applicants are eligible to apply if, before the start of the project, they have received a PhD from a research organisation mentioned under article 1.1 paragraph 1 of the NWO Grant Rules. The complete list of research organisations can also be found in the Call for Proposals. Appli…",
-      "details_published": true,
-      "restrictions": {
-        "invited_only": false,
-        "note": ""
-      },
-      "prerequisites": [],
-      "first_seen": "2020-01-01"
-    },
-    {
-      "id": "scientific-meetings-and-consultations-2026",
-      "title": "Scientific Meetings and Consultations 2026",
-      "url": "https://www.nwo.nl/en/calls/scientific-meetings-and-consultations-2026",
-      "status": "open",
-      "deadline": "2026-12-07",
-      "deadline_dates": [
-        "2026-01-06",
-        "2026-02-27",
-        "2026-03-03",
-        "2026-04-23",
-        "2026-05-19",
-        "2026-07-09",
-        "2026-07-14",
-        "2026-09-01",
-        "2026-09-10",
-        "2026-10-29",
-        "2026-11-03",
-        "2026-12-07",
-        "2026-12-24"
-      ],
-      "deadline_dates_labelled": [
-        {
-          "date": "2026-01-06",
-          "label": "opening (from text)",
-          "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
-        },
-        {
-          "date": "2026-02-27",
-          "label": null,
-          "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
-        },
-        {
-          "date": "2026-03-03",
-          "label": null,
-          "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
-        },
-        {
-          "date": "2026-04-23",
-          "label": null,
-          "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
-        },
-        {
-          "date": "2026-05-19",
-          "label": null,
-          "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
-        },
-        {
-          "date": "2026-07-09",
-          "label": null,
-          "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
-        },
-        {
-          "date": "2026-07-14",
-          "label": null,
-          "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
-        },
-        {
-          "date": "2026-09-01",
-          "label": null,
-          "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
-        },
-        {
-          "date": "2026-09-10",
-          "label": null,
-          "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
-        },
-        {
-          "date": "2026-10-29",
-          "label": null,
-          "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
-        },
-        {
-          "date": "2026-11-03",
-          "label": null,
-          "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
-        },
-        {
-          "date": "2026-12-07",
-          "label": "Upcoming submission date",
-          "context": ""
-        },
-        {
-          "date": "2026-12-24",
-          "label": null,
-          "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
-        }
-      ],
-      "rolling": true,
-      "finance_type": "",
-      "programme": "Scientific Meetings and Consultations (ENW)",
-      "budget": "€600,000",
-      "target_groups": "Interdisciplinary Collaboration International Collaboration Starting Researchers",
-      "purpose": "NWO perceives a duty to encourage national and international knowledge networks as well as to promote all forms of monodisciplinary, interdisciplinary and transdisciplinary collaboration, along with collaboration throughout the knowledge ch…",
-      "who_can_apply": "Full, associate and assistant professors, other researchers with a comparable position, postdocs, and PhD candidates may submit an application if they have a paid position, for at least until the meeting or consultation for which funding is requested, at one of the following organisations (see extra conditions in section 3.1 of the Call for proposals): Universities as referred to in Article 1.8(1) of the Higher Education and Scientific Research Act and universities listed in the Policy Rules for Universities in the Kingdom of the Netherlands University medical centres, by which is meant teachi…",
       "details_published": true,
       "restrictions": {
         "invited_only": false,
@@ -1552,6 +1475,103 @@
       "target_groups": "Knowledge Utilisation",
       "purpose": "Many scientific findings never reach the market. Researchers often do not have the experience and knowledge needed to set up a commercial organization and to come to a market-ready product or service. It is usually too early for private inv…",
       "who_can_apply": "The Venture Challenge is intended for teams of at least three and a maximum of four people who are planning to bring a product or service in the field of life sciences & health to the market as a new start-up. The product or service is based on a new technological discovery or a new application of existing technology, grounded in scientific research. More specifically, it concerns a new therapy or medicine, diagnostics, medical device or a technology for improving existing - or accelerating the development of new - therapies or medicines. The team consists of the person who made the scientific…",
+      "details_published": true,
+      "restrictions": {
+        "invited_only": false,
+        "note": ""
+      },
+      "prerequisites": [],
+      "first_seen": "2020-01-01"
+    },
+    {
+      "id": "scientific-meetings-and-consultations-2026",
+      "title": "Scientific Meetings and Consultations 2026",
+      "url": "https://www.nwo.nl/en/calls/scientific-meetings-and-consultations-2026",
+      "status": "open",
+      "deadline": "2026-12-24",
+      "deadline_dates": [
+        "2026-01-06",
+        "2026-02-27",
+        "2026-03-03",
+        "2026-04-23",
+        "2026-05-19",
+        "2026-07-09",
+        "2026-07-14",
+        "2026-09-01",
+        "2026-09-10",
+        "2026-10-29",
+        "2026-11-03",
+        "2026-12-24"
+      ],
+      "deadline_dates_labelled": [
+        {
+          "date": "2026-01-06",
+          "label": "opening (from text)",
+          "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
+        },
+        {
+          "date": "2026-02-27",
+          "label": null,
+          "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
+        },
+        {
+          "date": "2026-03-03",
+          "label": null,
+          "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
+        },
+        {
+          "date": "2026-04-23",
+          "label": null,
+          "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
+        },
+        {
+          "date": "2026-05-19",
+          "label": null,
+          "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
+        },
+        {
+          "date": "2026-07-09",
+          "label": null,
+          "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
+        },
+        {
+          "date": "2026-07-14",
+          "label": null,
+          "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
+        },
+        {
+          "date": "2026-09-01",
+          "label": null,
+          "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
+        },
+        {
+          "date": "2026-09-10",
+          "label": null,
+          "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
+        },
+        {
+          "date": "2026-10-29",
+          "label": null,
+          "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
+        },
+        {
+          "date": "2026-11-03",
+          "label": null,
+          "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
+        },
+        {
+          "date": "2026-12-24",
+          "label": null,
+          "context": "Submission deadlines (deadline at 14:00:00 CE(S)T) Scientific meeting or consultation possible from: 6 January 2026 27 February 2026 3 March 2026 23 April 2026 19 May 2026 9 July 2"
+        }
+      ],
+      "rolling": true,
+      "finance_type": "",
+      "programme": "Scientific Meetings and Consultations (ENW)",
+      "budget": "€600,000",
+      "target_groups": "Interdisciplinary Collaboration International Collaboration Starting Researchers",
+      "purpose": "NWO perceives a duty to encourage national and international knowledge networks as well as to promote all forms of monodisciplinary, interdisciplinary and transdisciplinary collaboration, along with collaboration throughout the knowledge ch…",
+      "who_can_apply": "Full, associate and assistant professors, other researchers with a comparable position, postdocs, and PhD candidates may submit an application if they have a paid position, for at least until the meeting or consultation for which funding is requested, at one of the following organisations (see extra conditions in section 3.1 of the Call for proposals): Universities as referred to in Article 1.8(1) of the Higher Education and Scientific Research Act and universities listed in the Policy Rules for Universities in the Kingdom of the Netherlands University medical centres, by which is meant teachi…",
       "details_published": true,
       "restrictions": {
         "invited_only": false,
@@ -1716,12 +1736,14 @@
     },
     {
       "id": "large-scale-research-infrastructure-lsri-national-roadmap-consortia-2026",
-      "title": "Large Scale Research Infrastructure (LSRI) - National Roadmap consortia 2026",
+      "title": "Large-scale Research Infrastructure (LSRI) – National Roadmap Consortia 2026",
       "url": "https://www.nwo.nl/en/calls/large-scale-research-infrastructure-lsri-national-roadmap-consortia-2026",
-      "status": "in_preparation",
+      "status": "upcoming",
       "deadline": "2027-02-11",
       "deadline_dates": [
         "2027-02-11",
+        "2027-02-11",
+        "2027-06-01",
         "2027-06-01"
       ],
       "deadline_dates_labelled": [
@@ -1731,19 +1753,29 @@
           "context": ""
         },
         {
+          "date": "2027-02-11",
+          "label": null,
+          "context": "Deadline for statements of intent, including required attachments: 11 February 2027, before 14:00 CET Deadline for applications, including required attachments: 1 June 2027, before"
+        },
+        {
           "date": "2027-06-01",
           "label": "Closing date full application",
           "context": ""
+        },
+        {
+          "date": "2027-06-01",
+          "label": null,
+          "context": "Deadline for statements of intent, including required attachments: 11 February 2027, before 14:00 CET Deadline for applications, including required attachments: 1 June 2027, before"
         }
       ],
       "rolling": false,
-      "finance_type": "",
+      "finance_type": "Infrastructure",
       "programme": "National Roadmap for Large-Scale Research Infrastructure",
       "budget": "€100,000,000",
       "target_groups": "",
-      "purpose": "",
-      "who_can_apply": "",
-      "details_published": false,
+      "purpose": "Through this call, NWO aims to realise and make available high-quality large-scale research infrastructures (LSRIs) that are of the utmost importance to the Dutch research community, thereby enabling scientific advancement and innovation.",
+      "who_can_apply": "Grant applications can only be submitted by consortia with consent of one or more of the nine Roadmap Groups defined in the Roadmap LSRI 2026. A main applicant submits the statement of intent and the proposal on behalf of the consortium. There are four possible categories of participants within a consortium: Main applicant; Co-applicant(s); Co-funder(s) (optional); Cooperation partner(s) (optional). Main applicants are employed by one of the following institutes: Universities established in the Kingdom of the Netherlands; University medical centres; NWO and KNAW institutes; the Netherlands Can…",
+      "details_published": true,
       "restrictions": {
         "invited_only": false,
         "note": ""
@@ -1917,6 +1949,43 @@
       },
       "prerequisites": [],
       "first_seen": "2020-01-01"
+    },
+    {
+      "id": "big-chemistry-2026",
+      "title": "Big Chemistry 2026",
+      "url": "https://www.nwo.nl/en/calls/big-chemistry-2026",
+      "status": "open",
+      "deadline": "2027-02-23",
+      "deadline_dates": [
+        "2027-02-23",
+        "2027-02-23"
+      ],
+      "deadline_dates_labelled": [
+        {
+          "date": "2027-02-23",
+          "label": "Closing date full application",
+          "context": ""
+        },
+        {
+          "date": "2027-02-23",
+          "label": null,
+          "context": "Deadline application: Tuesday 23 February 2027, 14:00 CET"
+        }
+      ],
+      "rolling": false,
+      "finance_type": "",
+      "programme": "Big Chemistry",
+      "budget": "€2,550,421",
+      "target_groups": "",
+      "purpose": "This call aims to bridge the gap between experimental chemistry, automation and artificial intelligence. This can be achieved, for example, through the integration of technological reaction platforms for parallel and/or serial experiments, …",
+      "who_can_apply": "Applications are to be submitted by a main applicant and, if applicable, one or more co-applicants. An application is written by a consortium in which besides the applicants, other participants can be involved as well. There are four categories of participants that can participate in a consortium: Main applicant Co-applicant(s) Cooperation partner(s) Co-funder(s) A consortium should consist of at least a main applicant and a co-funder. Only main- and co-applicants applying under this Call for proposals are eligible to receive funding. Co-applicants can be employees of: the research organisatio…",
+      "details_published": true,
+      "restrictions": {
+        "invited_only": false,
+        "note": ""
+      },
+      "prerequisites": [],
+      "first_seen": "2026-10-26"
     },
     {
       "id": "nwo-talentprogramma-vici-ttw-2027",
@@ -2110,43 +2179,6 @@
       "first_seen": "2020-01-01"
     },
     {
-      "id": "gravitation-2027-frontier-research-for-consortia",
-      "title": "Gravitation 2027 - Frontier research for consortia",
-      "url": "https://www.nwo.nl/en/calls/gravitation-2027-frontier-research-for-consortia",
-      "status": "upcoming",
-      "deadline": "2027-03-30",
-      "deadline_dates": [
-        "2027-03-30",
-        "2027-03-30"
-      ],
-      "deadline_dates_labelled": [
-        {
-          "date": "2027-03-30",
-          "label": "Closing date full application",
-          "context": ""
-        },
-        {
-          "date": "2027-03-30",
-          "label": null,
-          "context": "The deadline for submitting the proposals is 30 March 2027, before 14:00:00 CET ."
-        }
-      ],
-      "rolling": false,
-      "finance_type": "Curiosity Driven Research",
-      "programme": "Gravitation Zwaartekracht 2.0",
-      "budget": "€159,250,000",
-      "target_groups": "Interdisciplinary Collaboration",
-      "purpose": "The Gravitation programme brings together researchers from one or more disciplines into consortia capable of positioning themselves at the global forefront of their respective research fields.",
-      "who_can_apply": "Only the Executive Boards of universities based in the Kingdom of the Netherlands —as the primary recipients of funding from the Ministry of Education, Culture and Science (OCW) (first stream funding)— may submit proposals to NWO under this programme. Each Executive Board may submit a maximum of four proposals. The technical submission via ISAAC must be carried out by the consortium coordinator. The coordinator serves as the primary point of contact for the proposal and, together with up to five other ‘principal investigators’ (PIs), forms the consortium’s scientific leadership. In this Call f…",
-      "details_published": true,
-      "restrictions": {
-        "invited_only": false,
-        "note": ""
-      },
-      "prerequisites": [],
-      "first_seen": "2020-01-01"
-    },
-    {
       "id": "reducing-drug-harm-towards-effective-societal-interventions",
       "title": "Reducing drug harm: towards effective societal interventions",
       "url": "https://www.nwo.nl/en/calls/reducing-drug-harm-towards-effective-societal-interventions",
@@ -2194,6 +2226,92 @@
           "context": "Participation in all synergy workshops in phase 2 is mandatory for the main applicants of the selected pre-proposals if they wish to act as main applicant of the full proposal."
         }
       ],
+      "first_seen": "2020-01-01"
+    },
+    {
+      "id": "gravitation-2027-frontier-research-for-consortia",
+      "title": "Gravitation 2027 - Frontier research for consortia",
+      "url": "https://www.nwo.nl/en/calls/gravitation-2027-frontier-research-for-consortia",
+      "status": "open",
+      "deadline": "2027-03-30",
+      "deadline_dates": [
+        "2027-03-30",
+        "2027-03-30"
+      ],
+      "deadline_dates_labelled": [
+        {
+          "date": "2027-03-30",
+          "label": "Closing date full application",
+          "context": ""
+        },
+        {
+          "date": "2027-03-30",
+          "label": null,
+          "context": "The deadline for submitting the proposals is 30 March 2027, before 14:00:00 CET ."
+        }
+      ],
+      "rolling": false,
+      "finance_type": "Curiosity Driven Research",
+      "programme": "Gravitation Zwaartekracht 2.0",
+      "budget": "€159,250,000",
+      "target_groups": "Interdisciplinary Collaboration",
+      "purpose": "The Gravitation programme brings together researchers from one or more disciplines into consortia capable of positioning themselves at the global forefront of their respective research fields.",
+      "who_can_apply": "Only the Executive Boards of universities based in the Kingdom of the Netherlands —as the primary recipients of funding from the Ministry of Education, Culture and Science (OCW) (first stream funding)— may submit proposals to NWO under this programme. Each Executive Board may submit a maximum of four proposals. The technical submission via ISAAC must be carried out by the consortium coordinator. The coordinator serves as the primary point of contact for the proposal and, together with up to five other ‘principal investigators’ (PIs), forms the consortium’s scientific leadership. In this Call f…",
+      "details_published": true,
+      "restrictions": {
+        "invited_only": false,
+        "note": ""
+      },
+      "prerequisites": [],
+      "first_seen": "2020-01-01"
+    },
+    {
+      "id": "kic-innovative-early-diagnostics-of-digestive-diseases",
+      "title": "KIC - Innovative early diagnostics of Digestive Diseases",
+      "url": "https://www.nwo.nl/en/calls/kic-innovative-early-diagnostics-of-digestive-diseases",
+      "status": "open",
+      "deadline": "2027-03-30",
+      "deadline_dates": [
+        "2026-11-17",
+        "2026-11-17",
+        "2027-03-30",
+        "2027-03-30"
+      ],
+      "deadline_dates_labelled": [
+        {
+          "date": "2026-11-17",
+          "label": "Closing date for letter of intent",
+          "context": ""
+        },
+        {
+          "date": "2026-11-17",
+          "label": null,
+          "context": "The deadline for submitting the mandatory statement of intent is 17 November 2026, before 14:00:00 CEST."
+        },
+        {
+          "date": "2027-03-30",
+          "label": "Closing date full application",
+          "context": ""
+        },
+        {
+          "date": "2027-03-30",
+          "label": null,
+          "context": "The deadline for submitting full proposals is 30 March 2027, before 14:00:00 CEST."
+        }
+      ],
+      "rolling": false,
+      "finance_type": "Collaboration with Partners",
+      "programme": "Innovative early diagnostics of digestive diseases",
+      "budget": "€1,500,000",
+      "target_groups": "Interdisciplinary Collaboration Collaboration with Industry",
+      "purpose": "Gastrointestinal (GI) diseases are among the top three causes of death in the Netherlands and account for approximately 10 per cent of total mortality. The impact of gastrointestinal diseases – a heterogeneous group comprising more than two…",
+      "who_can_apply": "Proposals are to be submitted by the main applicant and one or more co-applicants on behalf of the consortium. An application is prepared by a consortium, which includes the applicants and other participants. There are four categories of participants within a consortium: main applicant co-applicant(s) co-funder(s) cooperation partner(s) A consortium must comprise at least a main applicant, a co-applicant and two co-funders, as well as an expert by experience or a representative of a patients’ organisation, possibly supplemented by one or more cooperation partners.",
+      "details_published": true,
+      "restrictions": {
+        "invited_only": false,
+        "note": ""
+      },
+      "prerequisites": [],
       "first_seen": "2020-01-01"
     },
     {
@@ -2269,11 +2387,60 @@
       ],
       "rolling": false,
       "finance_type": "Collaboration with Partners",
-      "programme": "KIC 2024-2027 Mobiele en modulaire beeldvormende technologie voor een gezonde en veilige samenleving",
+      "programme": "KIC 2024-2027 Mobile and modular imaging technology for a healthy and safe society",
       "budget": "€7,000,000",
       "target_groups": "Interdisciplinary Collaboration Collaboration with social partners Applied Sciences Research Collaboration with Industry Knowledge Utilisation",
       "purpose": "​​ The main objective of this call for proposals is to develop, validate and demonstrate compact, portable and modular imaging systems. For example, in primary care, home environments, ambulances, mission areas (defence), drones or security…",
       "who_can_apply": "​​ To be eligible to submit a proposal, researchers must be employed for an indefinite period (with the associated employment contract*) or have a tenure track appointment at any of the following research organisations: ​universities and universities of applied sciences, as described in section 1.8, section 1 of the Dutch Higher Education and Research Act, or universities referred to in the Policy Rules for Universities in the Kingdom of the Netherlands; ​university medical centres, as described in section 1.13, section 1 of the Higher Education and Research Act; ​ KNAW institutes and NWO inst…",
+      "details_published": true,
+      "restrictions": {
+        "invited_only": false,
+        "note": ""
+      },
+      "prerequisites": [],
+      "first_seen": "2020-01-01"
+    },
+    {
+      "id": "driving-urban-transitions-call-2026",
+      "title": "Driving Urban Transitions Call 2026​",
+      "url": "https://www.nwo.nl/en/calls/driving-urban-transitions-call-2026",
+      "status": "open",
+      "deadline": "2027-04-15",
+      "deadline_dates": [
+        "2026-11-17",
+        "2026-11-17",
+        "2027-04-15",
+        "2027-04-15"
+      ],
+      "deadline_dates_labelled": [
+        {
+          "date": "2026-11-17",
+          "label": "Closing date for pre-proposals",
+          "context": ""
+        },
+        {
+          "date": "2026-11-17",
+          "label": null,
+          "context": "The submission deadline for pre-proposals is 17 November 2026, at 13:00 CET."
+        },
+        {
+          "date": "2027-04-15",
+          "label": "Closing date full application",
+          "context": ""
+        },
+        {
+          "date": "2027-04-15",
+          "label": null,
+          "context": "The submission deadline for full proposals is 15 April 2027, at 13:00 CEST."
+        }
+      ],
+      "rolling": false,
+      "finance_type": "Collaboration with Partners",
+      "programme": "Driving Urban Transitions to a sustainable future (DUT) European Partnerships Driving Urban Transitions to a sustainable future (DUT)",
+      "budget": "",
+      "target_groups": "Collaboration with social partners International Collaboration Applied Sciences Research Interdisciplinary Collaboration",
+      "purpose": "Many of today’s and tomorrow’s complex challenges must be tackled in cities and by urban communities. Urban areas are the places where change is needed to secure a sustainable future. The aim of this call is therefore to support transnation…",
+      "who_can_apply": "This call is open to transnational consortia of at least three partners requesting funding from three participating countries. At least two of these must be EU Member States or associated countries. Organisations which are not eligible for funding from a participating funder may join a consortium as self-funded partners, in addition to the minimum composition of the consortium. On the DUT Partnership website, you can find a list of participating countries and search for partners using the matchmaking platform. Researchers from universities and other knowledge organisations in the Kingdom of th…",
       "details_published": true,
       "restrictions": {
         "invited_only": false,
@@ -2331,7 +2498,7 @@
       ],
       "rolling": false,
       "finance_type": "",
-      "programme": "Circulariteit van materialen, componenten en constructies in offshore wind",
+      "programme": "Partnerschap NWO-EZK",
       "budget": "€2,730,000",
       "target_groups": "",
       "purpose": "",
