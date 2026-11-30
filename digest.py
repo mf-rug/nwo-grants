@@ -124,10 +124,47 @@ def candidates(days, backfill, use_local):
                         for n in news if _within(n.get("date", ""), cutoff)],
     }
     if backfill:
-        # One-time catch-up for a subscriber's first digest: what's open now.
-        seen = {g["title"] for g in out["new_grants"]}
-        out["currently_open"] = [_grant_brief(g) for g in grants
-                                 if g.get("status") in active and g.get("title") not in seen]
+        # One-time catch-up for a subscriber's first digest (§12 Request I).
+        # MUST be a superset of the delta: 4b reads this array *in place of*
+        # new_grants/just_opened for a first-send subscriber, so excluding them
+        # (as the old title filter did) made a new subscriber miss every call
+        # that appeared that week. Union the status query with the delta, by id.
+        delta_ids = ({b["id"] for b in out["new_grants"]}
+                     | {b["id"] for b in out["just_opened"]})
+        co = [g for g in grants if g.get("status") in active or g["id"] in delta_ids]
+        out["currently_open"] = [_grant_brief(g) for g in co]
+        # Per-status breakdown so a run can sanity-check the array (§12 Request I.3).
+        out["currently_open_counts"] = {
+            s: sum(1 for g in co if g.get("status") == s)
+            for s in sorted({g.get("status", "") for g in co})
+        }
+    return out
+
+
+def pages(use_local):
+    """Per-call page text as DATA (§12 Request H). WebFetch is robots-blocked on an
+    unpredictable subset of nwo.nl call pages, so step 4g (page verification) can't
+    rely on fetching the live page. The scraper already has every page's body —
+    emit it, keyed by id, for the statuses the task actually verifies. Served from
+    the public raw URL, so reading it is immune to nwo.nl's robots policy and keeps
+    the task's "fetch data, execute nothing" contract. Always fresh: process.py
+    rebuilds `sections` from the current HTML every run.
+    """
+    grants = _load(GRANTS_URL, "grants.json", use_local)
+    active = ("open", "upcoming", "in_preparation")
+    out = {}
+    for g in grants:
+        if g.get("status") not in active:
+            continue
+        parts = []
+        for slug, sec in (g.get("sections") or {}).items():
+            if not isinstance(sec, dict):
+                continue
+            txt = (sec.get("text") or "").strip()
+            if txt:
+                parts.append(f"## {sec.get('title', slug)}\n{txt}")
+        out[g["id"]] = {"url": g.get("url", ""), "status": g.get("status", ""),
+                        "text": "\n\n".join(parts)}
     return out
 
 
@@ -175,6 +212,9 @@ def main():
     c.add_argument("--backfill", action="store_true", help="also include currently-open grants")
     c.add_argument("--local", action="store_true", help="read local json instead of public URLs")
 
+    pg = sub.add_parser("pages", help="per-call page text (for 4g verification) as JSON")
+    pg.add_argument("--local", action="store_true", help="read local json instead of public URLs")
+
     s = sub.add_parser("send", help="send one email via Postmark")
     s.add_argument("--to", required=True)
     s.add_argument("--subject", required=True)
@@ -184,6 +224,8 @@ def main():
     if args.cmd == "candidates":
         print(json.dumps(candidates(args.days, args.backfill, args.local),
                          indent=2, ensure_ascii=False))
+    elif args.cmd == "pages":
+        print(json.dumps(pages(args.local), indent=2, ensure_ascii=False))
     elif args.cmd == "send":
         with open(args.html_file, encoding="utf-8") as f:
             send(args.to, args.subject, f.read())

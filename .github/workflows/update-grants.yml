@@ -40,17 +40,20 @@ jobs:
       # fetches DATA. It is not allowed to download and execute digest.py at
       # run time: the sandbox classifier refuses that as "Code from External".
       # candidates.json = the weekly delta; currently_open.json = all open calls,
-      # for an automatic first-send backfill to new subscribers (changelog §11).
-      - name: Precompute digest candidates + currently-open set
+      # for an automatic first-send backfill to new subscribers (changelog §11);
+      # pages.json = per-call page text for step-4g verification, since WebFetch
+      # is robots-blocked on an unpredictable subset of nwo.nl pages (§12 Request H).
+      - name: Precompute digest candidates + currently-open set + page text
         run: |
           python digest.py candidates --days 21 --local > candidates.json
           python digest.py candidates --days 21 --local --backfill > currently_open.json
+          python digest.py pages --local > pages.json
 
       - name: Commit if changed
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add grants.json grants_list.json news.json candidates.json currently_open.json md/
+          git add grants.json grants_list.json news.json candidates.json currently_open.json pages.json md/
           if git diff --staged --quiet; then
             echo "No changes — data is up to date."
           else

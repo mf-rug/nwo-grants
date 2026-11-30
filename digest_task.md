@@ -14,8 +14,9 @@ Everything the task needs is reachable from a cloud run:
 | What | Where |
 | --- | --- |
 | candidates | `candidates.json`, fetched from the **public** raw URL on `main` — **data, not code** |
-| first-send backfill | `currently_open.json`, same place — all open calls, for new subscribers |
-| who builds them | the weekly Action runs `digest.py candidates --local` and commits the result |
+| first-send backfill | `currently_open.json`, same place — all open/upcoming/in_prep calls **plus the delta** (superset; §12 I), for new subscribers |
+| call-page text | `pages.json`, same place — `{id: {url, status, text}}` for every open/upcoming/in_prep call. **Read this for 4g verification instead of WebFetching nwo.nl** (§12 H) |
+| who builds them | the weekly Action runs `digest.py candidates --local` / `digest.py pages --local` and commits the result |
 | subscribers | Google Sheet `15D1PibZUdL2JrpZcl08dxV9aW0Spr_4QIYLdaLSSZJI` (Form responses) |
 | profile cache | Google Sheet `1rT9GBDefOBAj9hufVOm5YGvF3jvrKkwtu7fnQR6freg`, tab `profiles` |
 | sent-log | the same Sheet, tab `sent` |
@@ -194,10 +195,16 @@ The live task's prompt is authoritative; this is its shape.
 4. **Shortlist, then verify**: read the sent-log → topic fit → eligibility from
    `who_can_apply` / `target_groups` → drop `invited_only` unless clearly eligible →
    skip anything closing within ~3 weeks (earliest date for multi-stage calls) →
-   **WebFetch each survivor's call page** and drop what it contradicts → never
-   invent a rationale for `details_published: false` → **drop anything already in
-   the sent-log for that subscriber**. No padding; if nothing survives the body is
-   exactly "Nothing new in your areas this week."
+   **verify each survivor against its `pages.json` entry** (full call-page text as
+   data, keyed by id) and drop what it contradicts → never invent a rationale for
+   `details_published: false` → **drop anything already in the sent-log for that
+   subscriber**. No padding; if nothing survives the body is exactly "Nothing new in
+   your areas this week."
+   *(4g)* `pages.json` replaces the live WebFetch of the call page, which was
+   robots-blocked on an unpredictable subset of nwo.nl pages (§12 H). An id absent
+   from `pages.json` (should not happen for an open/upcoming/in_prep call) is the
+   only case to fall back to WebFetch, and if that too fails, keep the item but not
+   in a main section on an unverified clean record.
 5. Compose the HTML body, inline CSS, only the non-empty sections.
 6. Send without a script: read the token and sender from the secrets Sheet, write
    `pm.conf` and one JSON payload per recipient with the file-writing tool, then

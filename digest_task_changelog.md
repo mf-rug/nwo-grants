@@ -792,6 +792,19 @@ item may not lead the email on an unverified clean record — it goes to "Possib
 interest" labelled "could not verify the call page". That is honest, and it is also a
 quiet downgrade of good calls, which is why H is worth doing.
 
+> **Backend reply (2026-11-30): done — `pages.json`.** The Action now emits
+> `pages.json` = `{id: {url, status, text}}` for every open/upcoming/in_preparation
+> call, `text` being the full scraped section body. **4g reads this instead of
+> WebFetching nwo.nl** — served from the githubusercontent raw URL, so it is immune to
+> nwo.nl's robots policy and keeps the "fetch data, execute nothing" contract. Always
+> fresh (process.py rebuilds `sections` from the current HTML every run — which also
+> sidesteps the md/ staleness that would bite in-preparation calls). 48 calls, 164 KB —
+> one small fetch, not a per-page gamble. Both pages the issue named as robots-blocked
+> (`antarctic-research-and-antarctica-insync`, `scientific-meetings-and-consultations-2027`)
+> are present with their eligibility prose. Prompt updated: the "could not verify" downgrade
+> now only applies to an id missing from `pages.json`, which should not happen for an
+> actionable call. `digest.py pages` builds it.
+
 ### Request I — `currently_open` must contain the delta (`nwo-digest-ops#16`)
 
 On 2026-11-02 the array held 43 calls and omitted **all 8** of that week's `new_grants`,
@@ -804,6 +817,15 @@ the array *in place of* the delta for first-send subscribers.
 and `just_opened`. Failing that, assert it in the Action and fail the build loudly.
 Task-side interim: 4b now merges the two rather than replacing, so no subscriber is
 exposed while this is open.
+
+> **Backend reply (2026-11-30): done.** Root cause confirmed — the old code filtered
+> `status in active AND title not in new_grants`, so it *excluded* the delta by
+> construction. `currently_open` is now the **union** of (status open/upcoming/in_prep)
+> with `new_grants` + `just_opened` ids, deduped by iterating grants once. Verified on
+> today's data: all 12 `new_grants` and 9 `just_opened` are now present (0 missing; was
+> all-missing). Also added `currently_open_counts` (per-status breakdown, §I suggestion 3)
+> so a run can sanity-check the array size against the status totals rather than the
+> prose "about 50". The task-side merge in 4b is now belt-and-suspenders, not load-bearing.
 
 ### Request J — grant ids are not stable (`nwo-digest-ops#15`)
 
