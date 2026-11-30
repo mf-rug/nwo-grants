@@ -766,6 +766,106 @@ nothing when the data is right.
 > - `grants.json` backfilled; `candidates.json`/`currently_open.json` regenerated;
 >   `digest.py` already passes all three fields through.
 
+## 12. Seven weeks of live running (2026-10-12 … 2026-11-23) — seven NEW requests
+
+The digest has gone out every Monday without a failure. Seven defects surfaced that the
+task cannot fix from its side, each with a filed issue in `mf-rug/nwo-digest-ops` that
+carries the full evidence. **None of these has been acted on** — the only commits on this
+repo since 2026-10-07 are the Action's own weekly auto-updates. Listed by value.
+
+### Request H — give the task the call-page text (`nwo-digest-ops#12`) — HIGHEST
+
+`WebFetch` returns `{"error_type":"ROBOTS_DISALLOWED"}` on *some* nwo.nl call pages while
+others succeed in the same run. Step 4g — reading the live page — is the only place
+several restriction classes exist at all (Request F's residue, LSRI-style consortium
+limits, scope the record missed). So the digest's last line of defence covers an
+unpredictable subset of calls, and a run cannot tell "verified clean" from "unverifiable".
+
+**Asked for:** the Action already fetches every call page while scraping. Store the body
+text per call, in `candidates.json` or a sibling file. 4g then reads DATA instead of
+re-fetching, which is both immune to robots policy and consistent with the task's
+"fetch data, execute nothing" constraint. This single change would retire the weakest
+link in the whole pipeline.
+
+Task-side interim (now in the prompt): an unfetchable page never drops an item, but the
+item may not lead the email on an unverified clean record — it goes to "Possibly also of
+interest" labelled "could not verify the call page". That is honest, and it is also a
+quiet downgrade of good calls, which is why H is worth doing.
+
+### Request I — `currently_open` must contain the delta (`nwo-digest-ops#16`)
+
+On 2026-11-02 the array held 43 calls and omitted **all 8** of that week's `new_grants`,
+every one of them `open`/`upcoming`/`in_preparation` — the statuses it claims to cover.
+The two sets are disjoint, not nested. A subscriber joining that week would have missed
+three Vici 2027 rounds and Big Chemistry 2026, and never seen them again, because 4b uses
+the array *in place of* the delta for first-send subscribers.
+
+**Asked for:** build `currently_open` as the union of the status query with `new_grants`
+and `just_opened`. Failing that, assert it in the Action and fail the build loudly.
+Task-side interim: 4b now merges the two rather than replacing, so no subscriber is
+exposed while this is open.
+
+### Request J — grant ids are not stable (`nwo-digest-ops#15`)
+
+NWO dropped the `ngf-` prefix mid-flight: `ngf-big-chemistry-2026` became
+`big-chemistry-2026`, arrived with `first_seen` set to that day, and would have led the
+email two weeks after the subscriber was told about it. The sent-log keys on the id.
+
+**Asked for:** key on the canonical call URL, or keep an `aliases` list when a call
+disappears and a near-identical one appears. Task-side interim: the run now compares
+titles against the sent-log before treating anything as new — which does not survive a
+re-slug that also rewords the title.
+
+### Request K — resolve scraped hrefs properly (`nwo-digest-ops#14`) — TRIVIAL
+
+News items pointing off-site get the base URL prepended unconditionally, producing
+`https://www.nwo.nlhttps://www.openscience.nl/…`. One-line fix: `urllib.parse.urljoin`,
+which leaves absolute hrefs untouched. Guard worth adding: reject any url with `://`
+twice. Task-side interim: the run repairs or drops such links rather than emailing them.
+
+### Request L — `details_published` has false negatives (`nwo-digest-ops#13`)
+
+`ngf-big-chemistry-2026` shipped `details_published: false` with empty `purpose` while its
+page published three named research lines and a compulsory AI component. 4h sends such an
+item out as a contentless "details not yet published" line — here, the scope text was
+exactly what decided fit. Likely cause: the flag keys on `who_can_apply`/`target_groups`
+rather than on any body text, and in-preparation calls publish scope before eligibility.
+
+**Asked for:** set it from the presence of *any* captured body field, or split it into
+`scope_published` / `eligibility_published`.
+
+### Request M — provisional dates are carried forward silently (`nwo-digest-ops#18`)
+
+`kic-sovereignty-over-software` ships `2027-06-22` under `Closing date full application`;
+the page says 28 September 2027. One date, correct label, wrong value — no agent-side
+heuristic can catch that, only the page can, and Request H is what makes the page
+reliable. The call is `in_preparation`, where NWO's own disclaimer says dates move until
+the Board approves the text.
+
+**Asked for:** re-scrape dates for `in_preparation`/`upcoming` calls each run rather than
+carrying a first-seen value; and a `scraped_on` per record so a fresh date is
+distinguishable from one months old. Task-side interim: such dates are now rendered as
+"expected 28 Sep 2027", never as firm gates.
+
+### Request N — NWO publishes news twice, in Dutch and English (`nwo-digest-ops#17`)
+
+Same item, same date, two URLs. URL-keyed dedupe does not relate them, so it goes out
+twice a week apart. Roughly 4% of one week's news volume.
+
+**Asked for:** pair them on the call slug the item announces, or on same-date
+`Vooraankondiging:`/`Pre-announcement:` titles. Task-side interim: the run pairs them and
+keeps the English one — note that first-seen-wins would ship the Dutch title into an
+English digest, which is what happened on 2026-11-09.
+
+### What this list says about the division of labour
+
+Every one of these was found by a run, reported with evidence and a suggested fix, and
+then mitigated task-side so no subscriber was harmed. That is the issue tracker working
+as intended. But six of the seven mitigations are heuristics standing in for a data fix,
+and they accumulate: the prompt is now carrying roughly a page of workarounds whose only
+justification is that the record cannot be trusted on a particular point. **H and I are
+the two that would pay for themselves immediately.**
+
 ### Declined, for the record
 
 `nwo-digest-ops#3` also suggested promoting news items titled `Call open: ...` into
