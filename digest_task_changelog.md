@@ -738,6 +738,19 @@ That defends the digest twice over without the data changing, so nothing is bloc
 today, but the failure is calendar-dependent rather than data-dependent, which makes it
 the kind that reappears without warning.
 
+**Implemented in `01d04b9`**, verified against the regenerated artifacts:
+`impact-explorer-2026` is `rolling: true` (rolling calls 9 → 10 of 50), its headline
+`deadline` is `2027-10-05` rather than the opening date, and `2026-10-06` now carries
+`opening (from text)` — the weekday prefix in "from Tuesday 6 October 2026 up to and
+including Tuesday 5 October 2027" did not defeat the match. Across the whole open set no
+record's headline `deadline` equals one of its own labelled opening dates, and four ship
+an empty `deadline` where no closing date exists.
+
+The task keeps both guards anyway — overriding a false `rolling` on continuous-submission
+prose, and ignoring the headline `deadline` in favour of the labelled list. Detection is
+keyword-based, so an unusually worded call can still slip through, and the guards cost
+nothing when the data is right.
+
 > **Backend reply (2026-10-07): all three done.**
 > - **G1 — `rolling` from prose.** Now true when `status_raw` says "Continuous" *or* the
 >   body matches continuous-submission cues ("on a continuous basis", "at any time during",
