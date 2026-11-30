@@ -17,6 +17,7 @@ Usage:
 import json
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import urljoin
 
 import requests
 from bs4 import BeautifulSoup
@@ -82,7 +83,11 @@ def scrape_recent(session):
                 "id":      href.rsplit("/", 1)[-1],
                 "title":   a.get_text(strip=True),
                 "date":    iso[:10],
-                "url":     BASE + href,
+                # Some items link off-site with an ABSOLUTE href (openscience.nl
+                # and other partner sites). urljoin leaves those untouched and
+                # resolves relative hrefs as before; concatenating BASE + href
+                # produced "https://www.nwo.nlhttps://..." dead links.
+                "url":     urljoin(BASE, href),
                 "summary": intro.get_text(strip=True) if intro else "",
                 "is_pre_announcement": href.startswith("/en/news/pre-announcement-"),
             })
