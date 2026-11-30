@@ -1,5 +1,104 @@
 [
   {
+    "id": "pre-announcement-call-for-research-into-the-large-scale-application-of-metal-powders-as-an-energy-carrier",
+    "title": "Pre-announcement: call for research into the large-scale application of metal powders as an energy carrier",
+    "date": "2026-11-30",
+    "url": "https://www.nwo.nl/en/news/pre-announcement-call-for-research-into-the-large-scale-application-of-metal-powders-as-an-energy-carrier",
+    "summary": "NWO is expected to launch the call ‘NWA Metal Power: Systemic and societal challenges in the large-scale adoption of...",
+    "is_pre_announcement": true,
+    "first_seen": "2026-11-30"
+  },
+  {
+    "id": "two-new-members-join-nwos-advisory-council",
+    "title": "Two new members join NWO’s advisory council",
+    "date": "2026-11-30",
+    "url": "https://www.nwo.nl/en/news/two-new-members-join-nwos-advisory-council",
+    "summary": "Klaas Dijkhoff (former politician and entrepreneur) and Haroon Sheikh (philosopher) have recently joined NWO’s advisory...",
+    "is_pre_announcement": false,
+    "first_seen": "2026-11-30"
+  },
+  {
+    "id": "9-take-off-phase-1-projects-awarded",
+    "title": "9 Take-off phase 1 projects awarded",
+    "date": "2026-11-30",
+    "url": "https://www.nwo.nl/en/news/9-take-off-phase-1-projects-awarded",
+    "summary": "Nine projects have been awarded funding within the Take-off phase 1 Feasibility Studies 2026. The Take-off programme...",
+    "is_pre_announcement": false,
+    "first_seen": "2026-11-30"
+  },
+  {
+    "id": "fourteen-academic-books-to-be-made-available-as-open-access-shortly",
+    "title": "Fourteen academic books to be made available as open access shortly",
+    "date": "2026-11-26",
+    "url": "https://www.nwo.nl/en/news/fourteen-academic-books-to-be-made-available-as-open-access-shortly",
+    "summary": "In the third quarter of 2026, NWO awarded grants to fourteen authors to enable them to publish their academic books open...",
+    "is_pre_announcement": false,
+    "first_seen": "2026-11-30"
+  },
+  {
+    "id": "perspectief-boosts-innovation-with-30-million-in-funding",
+    "title": "Perspectief boosts innovation with 30 million in funding",
+    "date": "2026-11-26",
+    "url": "https://www.nwo.nl/en/news/perspectief-boosts-innovation-with-30-million-in-funding",
+    "summary": "Eight research consortia are set to get started thanks to funding from the Perspectief programme. The projects are...",
+    "is_pre_announcement": false,
+    "first_seen": "2026-11-30"
+  },
+  {
+    "id": "10-years-of-replication-studies-at-nwo",
+    "title": "10 years of replication studies at NWO",
+    "date": "2026-11-25",
+    "url": "https://www.nwo.nl/en/news/10-years-of-replication-studies-at-nwo",
+    "summary": "A recent report by the Rathenau Institute shows that Dutch people give science the highest rating of all institutions...",
+    "is_pre_announcement": false,
+    "first_seen": "2026-11-30"
+  },
+  {
+    "id": "jocelien-olivier-appointed-as-new-member-of-the-domain-board-science",
+    "title": "Jocelien Olivier appointed as new member of the Domain Board Science",
+    "date": "2026-11-25",
+    "url": "https://www.nwo.nl/en/news/jocelien-olivier-appointed-as-new-member-of-the-domain-board-science",
+    "summary": "The NWO Executive Board has appointed Jocelien Olivier as a member of NWO’s Domain Board Science (ENW) with effect from...",
+    "is_pre_announcement": false,
+    "first_seen": "2026-11-30"
+  },
+  {
+    "id": "call-open-digital-innovation-and-labour-productivity-in-smes-kic",
+    "title": "Call open: Digital innovation and labour productivity in SMEs (KIC)",
+    "date": "2026-11-25",
+    "url": "https://www.nwo.nl/en/news/call-open-digital-innovation-and-labour-productivity-in-smes-kic",
+    "summary": "NWO has opened the KIC call ‘Human Capital – Human Potential: Digital Innovation and Labour Productivity’ for...",
+    "is_pre_announcement": false,
+    "first_seen": "2026-11-30"
+  },
+  {
+    "id": "revised-nwa-science-communication-call-now-open-for-applications",
+    "title": "Revised NWA Science Communication call now open for applications",
+    "date": "2026-11-25",
+    "url": "https://www.nwo.nl/en/news/revised-nwa-science-communication-call-now-open-for-applications",
+    "summary": "NWO has opened the NWA Science Communication (WECOM) 2027 call for applications. Through this call, NWO funds science...",
+    "is_pre_announcement": false,
+    "first_seen": "2026-11-30"
+  },
+  {
+    "id": "kic-call-open-mobile-and-modular-imaging-technology-for-a-healthy-and-safe-society",
+    "title": "KIC call open: Mobile and modular imaging technology for a healthy and safe society",
+    "date": "2026-11-25",
+    "url": "https://www.nwo.nl/en/news/kic-call-open-mobile-and-modular-imaging-technology-for-a-healthy-and-safe-society",
+    "summary": "The KIC call for proposals on ‘Mobile and modular imaging technology for a healthy and safe society’ is now open for...",
+    "is_pre_announcement": false,
+    "first_seen": "2026-11-30"
+  },
+  {
+    "id": "new-nwa-call-for-sustainable-collaboration-in-dutch-archaeology",
+    "title": "New NWA Call for sustainable collaboration in Dutch archaeology",
+    "date": "2026-11-24",
+    "url": "https://www.nwo.nl/en/news/new-nwa-call-for-sustainable-collaboration-in-dutch-archaeology",
+    "summary": "The NWA Call ‘Archaeology in connection: from site to impact’ is expected to open in January. This Call for proposals...",
+    "is_pre_announcement": false,
+    "first_seen": "2026-11-30"
+  },
+  {
     "id": "pre-announcement-new-round-of-open-technology-programme-2027",
     "title": "Pre-announcement: New round of Open Technology Programme 2027",
     "date": "2026-11-23",
