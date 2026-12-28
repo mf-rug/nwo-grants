@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-28",
   "window_days": 21,
   "source_counts": {
-    "grants_total": 201,
-    "news_total": 125
+    "grants_total": 202,
+    "news_total": 128
   },
   "new_grants": [
     {
@@ -41,7 +41,7 @@
       "id": "kic-navigating-transitions-new-monitoring-evaluation-and-learning-practices-for-mission-driven-system-change",
       "title": "KIC - Navigating Transitions: New Monitoring, Evaluation and Learning practices for Mission-Driven System Change.",
       "url": "https://www.nwo.nl/en/calls/kic-navigating-transitions-new-monitoring-evaluation-and-learning-practices-for-mission-driven-system-change",
-      "status": "upcoming",
+      "status": "open",
       "deadline": "2027-01-14",
       "deadline_dates": [
         "2027-01-14",
@@ -97,6 +97,56 @@
       },
       "prerequisites": [],
       "first_seen": "2026-12-21"
+    },
+    {
+      "id": "nano-and-advanced-technologies-for-developing-diagnostic-tools-to-improve-the-detection-and-the-clinical-management-of-non-communicable-diseases-nanodiagncd",
+      "title": "Nano and advanced technologies for developing diagnostic tools to improve the detection and the clinical management of non-communicable diseases (NanoDiagNCD)",
+      "url": "https://www.nwo.nl/en/calls/nano-and-advanced-technologies-for-developing-diagnostic-tools-to-improve-the-detection-and-the-clinical-management-of-non-communicable-diseases-nanodiagncd",
+      "status": "upcoming",
+      "deadline": "2027-01-19",
+      "deadline_dates": [
+        "2027-01-19",
+        "2027-06-09",
+        "2027-06-19"
+      ],
+      "deadline_dates_labelled": [
+        {
+          "date": "2027-01-19",
+          "label": null,
+          "context": "Deadline for submitting a pre-proposal (compulsory) is 19 January 2027 at 12:00 CET."
+        },
+        {
+          "date": "2027-06-09",
+          "label": null,
+          "context": "Deadline for submitting a full proposal (by invitation) is 9 June 2027 at 12:00 CEST."
+        },
+        {
+          "date": "2027-06-19",
+          "label": "Closing date full application",
+          "context": ""
+        }
+      ],
+      "rolling": false,
+      "finance_type": "Collaboration with Partners",
+      "programme": "ERA for Health (ERA4Health)",
+      "budget": "€3,259,521",
+      "target_groups": "Interdisciplinary Collaboration International Collaboration Collaboration with social partners Applied Sciences Research",
+      "purpose": "The European Partnership ERA4Health aims to enable researchers in different countries to build a valuable collaboration on common interdisciplinary research projects within the broader themes of cardiovascular diseases, nanomedicine, nutrio…",
+      "who_can_apply": "This call is open to transnational consortia of at least three partners from three different participating countries requesting funding from at least three different funders. Organisations which are not eligible for funding from a participating funder may join a consortium as self-funded partner. In the Call for proposals, you can find a list of participating countries. Researchers from research organisations in the Kingdom of the Netherlands can submit applications for funding from NWO. See the national requirements for NWO and the Call for Proposals for further information. Please note: for …",
+      "details_published": true,
+      "restrictions": {
+        "invited_only": false,
+        "note": ""
+      },
+      "prerequisites": [
+        {
+          "kind": "pre_proposal",
+          "mandatory": true,
+          "date": "2027-01-19",
+          "context": "Deadline for submitting a pre-proposal (compulsory) is 19 January 2027 at 12:00 CET."
+        }
+      ],
+      "first_seen": "2026-12-28"
     },
     {
       "id": "kic-new-materials-and-production-processes-for-large-scale-energy-storage-and-conversion",
@@ -222,41 +272,41 @@
       "first_seen": "2026-12-07"
     },
     {
-      "id": "caribbean-research-open-competition-2027",
-      "title": "Caribbean Research - Open Competition 2027",
-      "url": "https://www.nwo.nl/en/calls/caribbean-research-open-competition-2027",
-      "status": "in_preparation",
-      "deadline": "2027-03-04",
+      "id": "nwo-talentprogramma-vici-ssh-2027",
+      "title": "NWO-Talentprogramma Vici SSH 2027",
+      "url": "https://www.nwo.nl/en/calls/nwo-talentprogramma-vici-ssh-2027",
+      "status": "open",
+      "deadline": "2027-03-09",
       "deadline_dates": [
-        "2027-03-04",
-        "2027-04-01"
+        "2027-03-09",
+        "2027-09-07"
       ],
       "deadline_dates_labelled": [
         {
-          "date": "2027-03-04",
-          "label": "Closing date for letter of intent",
+          "date": "2027-03-09",
+          "label": "Closing date for pre-proposals",
           "context": ""
         },
         {
-          "date": "2027-04-01",
+          "date": "2027-09-07",
           "label": "Closing date full application",
           "context": ""
         }
       ],
       "rolling": false,
-      "finance_type": "",
-      "programme": "Caribbean research: a multidisciplinary approach - Open Competition",
-      "budget": "€1,000,000",
-      "target_groups": "",
-      "purpose": "",
-      "who_can_apply": "",
-      "details_published": false,
+      "finance_type": "Talent Development",
+      "programme": "NWO Talent Programme Vici SGW",
+      "budget": "",
+      "target_groups": "Interdisciplinary Collaboration Researchers from Abroad",
+      "purpose": "The aim of the NWO Talent Programme is to provide creative space for adventurous, talented, pioneering researchers to do research of their choice, develop their own line of research and further develop their talent. The Vici target group co…",
+      "who_can_apply": "The Vici target group consists of researchers at the stage of consolidation and further development of their own research group and leadership. They also possess academic qualities that clearly exceed what is usual and have demonstratable leadership and mentoring qualities. The Vici grant funds scientifically innovative research and gives researchers the opportunity to expand a research group, consolidate their leadership, and to deepen or expand their research line. Researchers may only submit an application if they have obtained their PhD in the fifteen years preceding the benchmark date of …",
+      "details_published": true,
       "restrictions": {
         "invited_only": false,
         "note": ""
       },
       "prerequisites": [],
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-21"
     },
     {
       "id": "nwo-talent-programme-vici-zonmw-2027",
@@ -308,47 +358,10 @@
       "first_seen": "2026-12-21"
     },
     {
-      "id": "nwo-talentprogramma-vici-ssh-2027",
-      "title": "NWO-Talentprogramma Vici SSH 2027",
-      "url": "https://www.nwo.nl/en/calls/nwo-talentprogramma-vici-ssh-2027",
-      "status": "open",
-      "deadline": "2027-03-09",
-      "deadline_dates": [
-        "2027-03-09",
-        "2027-09-07"
-      ],
-      "deadline_dates_labelled": [
-        {
-          "date": "2027-03-09",
-          "label": "Closing date for pre-proposals",
-          "context": ""
-        },
-        {
-          "date": "2027-09-07",
-          "label": "Closing date full application",
-          "context": ""
-        }
-      ],
-      "rolling": false,
-      "finance_type": "Talent Development",
-      "programme": "NWO Talent Programme Vici SGW",
-      "budget": "",
-      "target_groups": "Interdisciplinary Collaboration Researchers from Abroad",
-      "purpose": "The aim of the NWO Talent Programme is to provide creative space for adventurous, talented, pioneering researchers to do research of their choice, develop their own line of research and further develop their talent. The Vici target group co…",
-      "who_can_apply": "The Vici target group consists of researchers at the stage of consolidation and further development of their own research group and leadership. They also possess academic qualities that clearly exceed what is usual and have demonstratable leadership and mentoring qualities. The Vici grant funds scientifically innovative research and gives researchers the opportunity to expand a research group, consolidate their leadership, and to deepen or expand their research line. Researchers may only submit an application if they have obtained their PhD in the fifteen years preceding the benchmark date of …",
-      "details_published": true,
-      "restrictions": {
-        "invited_only": false,
-        "note": ""
-      },
-      "prerequisites": [],
-      "first_seen": "2026-12-21"
-    },
-    {
       "id": "open-competition-domain-science-xs-package-27-1",
       "title": "Open Competition Domain Science XS – package 27-1",
       "url": "https://www.nwo.nl/en/calls/open-competition-domain-science-xs-package-27-1",
-      "status": "upcoming",
+      "status": "open",
       "deadline": "2027-03-16",
       "deadline_dates": [
         "2027-03-16"
@@ -419,84 +432,41 @@
       "first_seen": "2026-12-21"
     },
     {
-      "id": "soil-health-solutions-for-resilient-food-systems",
-      "title": "Soil Health Solutions for Resilient Food Systems",
-      "url": "https://www.nwo.nl/en/calls/soil-health-solutions-for-resilient-food-systems",
-      "status": "open",
-      "deadline": "2027-03-30",
+      "id": "rubicon-2027-1",
+      "title": "Rubicon 2027-1",
+      "url": "https://www.nwo.nl/en/calls/rubicon-2027-1",
+      "status": "upcoming",
+      "deadline": "2027-04-01",
       "deadline_dates": [
-        "2026-03-31",
-        "2027-03-30",
-        "2027-03-30"
+        "2027-04-01",
+        "2027-04-06"
       ],
       "deadline_dates_labelled": [
         {
-          "date": "2026-03-31",
+          "date": "2027-04-01",
           "label": null,
-          "context": "The deadline for proposals is 30 March 2027 14:00:00 CEST at NWO and 31 March 2026 16:00:00 CST at CAS."
+          "context": "The deadline for this round is Tuesday 1 April 2027 at 14:00:00 hours CEST ."
         },
         {
-          "date": "2027-03-30",
+          "date": "2027-04-06",
           "label": "Closing date full application",
           "context": ""
-        },
-        {
-          "date": "2027-03-30",
-          "label": null,
-          "context": "The deadline for proposals is 30 March 2027 14:00:00 CEST at NWO and 31 March 2026 16:00:00 CST at CAS."
         }
       ],
       "rolling": false,
-      "finance_type": "Collaboration with Partners",
-      "programme": "Cooperation China (CAS) CAS",
-      "budget": "€2,000,000",
-      "target_groups": "",
-      "purpose": "Food systems worldwide face growing challenges in producing sufficient, nutritious food while operating within planetary boudaries. Climate change, soil degradation, biodiversity loss and pressure on land and water resources threaten the re…",
-      "who_can_apply": "Eligible consortia include researchers based in China and the Netherlands, with main applicants, co-applicants from different organizations, and a public/private collaboration partner. The consortium based in the Netherlands (applying for funding at NWO) should consist of: One main applicant, who will be the project leader on the Dutch side; At least one co-applicant, who is of a different organisation than the main applicant; Please note: a different faculty or different department is not sufficient; A collaboration partner from a public, semi-public or private practitioner organisation (for-…",
+      "finance_type": "Talent Development",
+      "programme": "Rubicon SGW",
+      "budget": "€4,316,750",
+      "target_groups": "International Collaboration Starting Researchers",
+      "purpose": "Rubicon is a mobility grant that enables talented researchers who recently completed or are about to complete their PhD to pursue research of their choice at a research organisation abroad for up to two years. Rubicon offers researchers the…",
+      "who_can_apply": "Researchers who completed their PhD no more than one year before April 1, 2027, may apply. Researchers who have not yet completed their PhD must provide a written statement from their supervisor approving their thesis. To qualify for funding, researchers must have completed their PhD at a Dutch research organisation mentioned under article 1.1 paragraph 1 of the NWO Grant Rules or in section 3.2 of the Call for Proposals. Applications must be submitted by individual researchers and not by pairs or teams of researchers. You may only submit an application for a Rubicon grant once. The full list …",
       "details_published": true,
       "restrictions": {
         "invited_only": false,
         "note": ""
       },
       "prerequisites": [],
-      "first_seen": "2026-11-30"
-    },
-    {
-      "id": "course-towards-a-flourishing-future-for-the-floriculture-region",
-      "title": "Course towards a flourishing future for the floriculture region",
-      "url": "https://www.nwo.nl/en/calls/course-towards-a-flourishing-future-for-the-floriculture-region",
-      "status": "in_preparation",
-      "deadline": "2027-04-20",
-      "deadline_dates": [
-        "2027-04-20",
-        "2027-12-14"
-      ],
-      "deadline_dates_labelled": [
-        {
-          "date": "2027-04-20",
-          "label": "Closing date for letter of intent",
-          "context": ""
-        },
-        {
-          "date": "2027-12-14",
-          "label": "Closing date full application",
-          "context": ""
-        }
-      ],
-      "rolling": false,
-      "finance_type": "",
-      "programme": "Thema 2025 - Sierteeltregio",
-      "budget": "€1,500,000",
-      "target_groups": "",
-      "purpose": "",
-      "who_can_apply": "",
-      "details_published": false,
-      "restrictions": {
-        "invited_only": false,
-        "note": ""
-      },
-      "prerequisites": [],
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-28"
     },
     {
       "id": "kic-3d-integration-technologies-and-sustainable-systemic-design-techniques-for-future-semiconductor-equipment",
@@ -756,78 +726,41 @@
       "first_seen": "2020-01-01"
     },
     {
-      "id": "nwa-science-communication-2027-instrument-2-strengthening-and-embedding",
-      "title": "NWA Science Communication 2027: Instrument 2 – Strengthening and Embedding",
-      "url": "https://www.nwo.nl/en/calls/nwa-science-communication-2027-instrument-2-strengthening-and-embedding",
+      "id": "nwo-talentprogramma-vici-ttw-2027",
+      "title": "NWO-Talentprogramma Vici TTW 2027",
+      "url": "https://www.nwo.nl/en/calls/nwo-talentprogramma-vici-ttw-2027",
       "status": "open",
-      "deadline": "2027-03-02",
+      "deadline": "2027-03-09",
       "deadline_dates": [
-        "2027-03-02",
-        "2027-03-02"
+        "2027-03-09",
+        "2027-09-07"
       ],
       "deadline_dates_labelled": [
         {
-          "date": "2027-03-02",
-          "label": "Closing date full application",
+          "date": "2027-03-09",
+          "label": "Closing date for pre-proposals",
           "context": ""
         },
         {
-          "date": "2027-03-02",
-          "label": null,
-          "context": "The deadline for submitting applications is 2 March 2027, by 14:00:00 CET ."
+          "date": "2027-09-07",
+          "label": "Closing date full application",
+          "context": ""
         }
       ],
       "rolling": false,
-      "finance_type": "Collaboration with Partners",
-      "programme": "WECOM (Science communication)",
+      "finance_type": "Talent Development",
+      "programme": "NWO Talent Programme Vici TTW",
       "budget": "",
-      "target_groups": "Interdisciplinary Collaboration Collaboration with social partners",
-      "purpose": "The instrument Strengthening and Embedding focuses on the further development of science communication projects that have previously been funded under the NWA Science Communication call. The aim is to strengthen, professionalise and embed e…",
-      "who_can_apply": "Applications are submitted by a main applicant on behalf of the consortium. In principle, the application must be submitted by the main applicant of an application that has been funded by NWO in previous rounds of the NWA Science Communication Instrument. There are three types of participants in a consortium: Main applicant Co-applicant(s) Collaboration partner(s) A consortium must consist of at least one main applicant and one collaboration partner. In this Call for proposals, NWO distinguishes between three categories of organisations where a main or co-applicant may be employed: Category A:…",
+      "target_groups": "Interdisciplinary Collaboration Researchers from Abroad",
+      "purpose": "The aim of the NWO Talent Programme is to provide creative space for adventurous, talented, pioneering researchers to do research of their choice, develop their own line of research and further develop their talent. The Vici target group co…",
+      "who_can_apply": "The Vici target group consists of researchers at the stage of consolidation and further development of their own research group and leadership. They also possess academic qualities that clearly exceed what is usual and have demonstratable leadership and mentoring qualities. The Vici grant funds scientifically innovative research and gives researchers the opportunity to expand a research group, consolidate their leadership, and to deepen or expand their research line. Researchers may only submit an application if they have obtained their PhD in the fifteen years preceding the benchmark date of …",
       "details_published": true,
       "restrictions": {
         "invited_only": false,
         "note": ""
       },
       "prerequisites": [],
-      "first_seen": "2026-11-23"
-    },
-    {
-      "id": "nwa-science-communication-2027-instrument-1-pioneers",
-      "title": "NWA Science communication 2027: Instrument 1 - Pioneers",
-      "url": "https://www.nwo.nl/en/calls/nwa-science-communication-2027-instrument-1-pioneers",
-      "status": "open",
-      "deadline": "2027-03-02",
-      "deadline_dates": [
-        "2027-03-02",
-        "2027-03-02"
-      ],
-      "deadline_dates_labelled": [
-        {
-          "date": "2027-03-02",
-          "label": "Closing date full application",
-          "context": ""
-        },
-        {
-          "date": "2027-03-02",
-          "label": null,
-          "context": "The deadline for submitting applications is 2 March 2027, before 14:00:00 CET ."
-        }
-      ],
-      "rolling": false,
-      "finance_type": "Collaboration with Partners",
-      "programme": "WECOM (Science communication)",
-      "budget": "",
-      "target_groups": "Collaboration with social partners",
-      "purpose": "The Pioneers instrument provides small-scale funding for the development and implementation of new and innovative science communication activities. The program serves as a testing ground where researchers can develop and test new approaches…",
-      "who_can_apply": "Applications are submitted by a main applicant on behalf of the consortium. There are three types of participants in a consortium: main applicant co-applicant(s) collaboration partner(s) A consortium must consist of at least one main applicant and one collaboration partner. In this Call for proposals, NWO distinguishes between three categories of organisations where a main or co-applicant may be employed: Category A: Research organisations Category B: Other research organisations Category C: Museums that are member of the museum association For more information about the categories and the req…",
-      "details_published": true,
-      "restrictions": {
-        "invited_only": false,
-        "note": ""
-      },
-      "prerequisites": [],
-      "first_seen": "2026-11-23"
+      "first_seen": "2026-10-19"
     },
     {
       "id": "nwo-talentprogramma-vici-enw-2027",
@@ -867,58 +800,21 @@
       "first_seen": "2026-10-19"
     },
     {
-      "id": "nwo-talentprogramma-vici-ttw-2027",
-      "title": "NWO-Talentprogramma Vici TTW 2027",
-      "url": "https://www.nwo.nl/en/calls/nwo-talentprogramma-vici-ttw-2027",
-      "status": "open",
-      "deadline": "2027-03-09",
-      "deadline_dates": [
-        "2027-03-09",
-        "2027-09-07"
-      ],
-      "deadline_dates_labelled": [
-        {
-          "date": "2027-03-09",
-          "label": "Closing date for pre-proposals",
-          "context": ""
-        },
-        {
-          "date": "2027-09-07",
-          "label": "Closing date full application",
-          "context": ""
-        }
-      ],
-      "rolling": false,
-      "finance_type": "Talent Development",
-      "programme": "NWO Talent Programme Vici TTW",
-      "budget": "",
-      "target_groups": "Interdisciplinary Collaboration Researchers from Abroad",
-      "purpose": "The aim of the NWO Talent Programme is to provide creative space for adventurous, talented, pioneering researchers to do research of their choice, develop their own line of research and further develop their talent. The Vici target group co…",
-      "who_can_apply": "The Vici target group consists of researchers at the stage of consolidation and further development of their own research group and leadership. They also possess academic qualities that clearly exceed what is usual and have demonstratable leadership and mentoring qualities. The Vici grant funds scientifically innovative research and gives researchers the opportunity to expand a research group, consolidate their leadership, and to deepen or expand their research line. Researchers may only submit an application if they have obtained their PhD in the fifteen years preceding the benchmark date of …",
-      "details_published": true,
-      "restrictions": {
-        "invited_only": false,
-        "note": ""
-      },
-      "prerequisites": [],
-      "first_seen": "2026-10-19"
-    },
-    {
-      "id": "reducing-drug-harm-towards-effective-societal-interventions",
-      "title": "Reducing drug harm: towards effective societal interventions",
-      "url": "https://www.nwo.nl/en/calls/reducing-drug-harm-towards-effective-societal-interventions",
+      "id": "soil-health-solutions-for-resilient-food-systems",
+      "title": "Soil Health Solutions for Resilient Food Systems",
+      "url": "https://www.nwo.nl/en/calls/soil-health-solutions-for-resilient-food-systems",
       "status": "open",
       "deadline": "2027-03-30",
       "deadline_dates": [
-        "2026-07-07",
+        "2026-03-31",
         "2027-03-30",
         "2027-03-30"
       ],
       "deadline_dates_labelled": [
         {
-          "date": "2026-07-07",
+          "date": "2026-03-31",
           "label": null,
-          "context": "7 July 2026 before 14."
+          "context": "The deadline for proposals is 30 March 2027 14:00:00 CEST at NWO and 31 March 2026 16:00:00 CST at CAS."
         },
         {
           "date": "2027-03-30",
@@ -928,111 +824,23 @@
         {
           "date": "2027-03-30",
           "label": null,
-          "context": "00u CEST Deadline pre-proposals 30 March 2027 before 14."
+          "context": "The deadline for proposals is 30 March 2027 14:00:00 CEST at NWO and 31 March 2026 16:00:00 CST at CAS."
         }
       ],
       "rolling": false,
       "finance_type": "Collaboration with Partners",
-      "programme": "Reducing drug harm: towards effective societal interventions",
-      "budget": "",
-      "target_groups": "Interdisciplinary Collaboration Collaboration with social partners Applied Sciences Research",
-      "purpose": "Drug use, production and trafficking affect health, the economy, safety and the living environment, and these domains continuously influence one another. The Netherlands has a high availability of a wide array of drugs, which are rapidly di…",
-      "who_can_apply": "The Call for Proposals invites knowledge institutions, societal organisations and citizens to jointly develop research proposals focused on the theme of drug(-related) harm. Pre-proposals and applications are submitted by a main applicant. The main applicant (or their replacement) must have participated in all synergy workshops of the second phase. Within the consortium, four categories of participants are distinguished: Main applicant Co-applicant(s) Cooperation partner(s) Co-funder(s) (not mandatory) The consortium must consist of at least a main applicant, a co-applicant and a cooperation p…",
-      "details_published": true,
-      "restrictions": {
-        "invited_only": false,
-        "note": ""
-      },
-      "prerequisites": [
-        {
-          "kind": "pre_proposal",
-          "mandatory": true,
-          "date": "2027-03-30",
-          "context": "Participation in all synergy workshops in phase 2 is mandatory for the main applicants of the selected pre-proposals if they wish to act as main applicant of the full proposal."
-        }
-      ],
-      "first_seen": "2020-01-01"
-    },
-    {
-      "id": "kic-mobile-and-modular-imaging-technology-for-a-healthy-and-safe-society",
-      "title": "KIC - Mobile and Modular Imaging Technology for a Healthy and Safe Society",
-      "url": "https://www.nwo.nl/en/calls/kic-mobile-and-modular-imaging-technology-for-a-healthy-and-safe-society",
-      "status": "open",
-      "deadline": "2027-04-13",
-      "deadline_dates": [
-        "2027-04-13",
-        "2027-05-13",
-        "2027-05-13"
-      ],
-      "deadline_dates_labelled": [
-        {
-          "date": "2027-04-13",
-          "label": null,
-          "context": "The deadline for submitting a request for the assessment of foreign organizations is 13 April 2027 , before 14:00:00 CEST."
-        },
-        {
-          "date": "2027-05-13",
-          "label": "Closing date full application",
-          "context": ""
-        },
-        {
-          "date": "2027-05-13",
-          "label": null,
-          "context": "The deadline for submitting proposals is 13 May 2027 , before 14:00:00 CEST."
-        }
-      ],
-      "rolling": false,
-      "finance_type": "Collaboration with Partners",
-      "programme": "KIC 2024-2027 Mobile and modular imaging technology for a healthy and safe society",
-      "budget": "€7,000,000",
-      "target_groups": "Interdisciplinary Collaboration Collaboration with social partners Applied Sciences Research Collaboration with Industry Knowledge Utilisation",
-      "purpose": "​​ The main objective of this call for proposals is to develop, validate and demonstrate compact, portable and modular imaging systems. For example, in primary care, home environments, ambulances, mission areas (defence), drones or security…",
-      "who_can_apply": "​​ To be eligible to submit a proposal, researchers must be employed for an indefinite period (with the associated employment contract*) or have a tenure track appointment at any of the following research organisations: ​universities and universities of applied sciences, as described in section 1.8, section 1 of the Dutch Higher Education and Research Act, or universities referred to in the Policy Rules for Universities in the Kingdom of the Netherlands; ​university medical centres, as described in section 1.13, section 1 of the Higher Education and Research Act; ​ KNAW institutes and NWO inst…",
+      "programme": "Cooperation China (CAS) CAS",
+      "budget": "€2,000,000",
+      "target_groups": "",
+      "purpose": "Food systems worldwide face growing challenges in producing sufficient, nutritious food while operating within planetary boudaries. Climate change, soil degradation, biodiversity loss and pressure on land and water resources threaten the re…",
+      "who_can_apply": "Eligible consortia include researchers based in China and the Netherlands, with main applicants, co-applicants from different organizations, and a public/private collaboration partner. The consortium based in the Netherlands (applying for funding at NWO) should consist of: One main applicant, who will be the project leader on the Dutch side; At least one co-applicant, who is of a different organisation than the main applicant; Please note: a different faculty or different department is not sufficient; A collaboration partner from a public, semi-public or private practitioner organisation (for-…",
       "details_published": true,
       "restrictions": {
         "invited_only": false,
         "note": ""
       },
       "prerequisites": [],
-      "first_seen": "2020-01-01"
-    },
-    {
-      "id": "human-capital-human-potential-digital-innovation-and-workforce-productivity",
-      "title": "Human Capital – Human Potential: Digital innovation and workforce productivity",
-      "url": "https://www.nwo.nl/en/calls/human-capital-human-potential-digital-innovation-and-workforce-productivity",
-      "status": "open",
-      "deadline": "2027-05-18",
-      "deadline_dates": [
-        "2027-05-18"
-      ],
-      "deadline_dates_labelled": [
-        {
-          "date": "2027-05-18",
-          "label": "Closing date full application",
-          "context": ""
-        }
-      ],
-      "rolling": false,
-      "finance_type": "Collaboration with Partners",
-      "programme": "Knowledge and Innovation Covenant Mission 2024-2027 Human capital - human potential: Digital innovation and labour productivity",
-      "budget": "€7,000,000",
-      "target_groups": "Interdisciplinary Collaboration Collaboration with social partners Applied Sciences Research Collaboration with Industry",
-      "purpose": "This Call for Proposals aims to contribute to improving the quality of work, workforce productivity, and innovation capacity within small and medium-sized enterprises (SMEs) in the Netherlands. On the one hand, it focusses on how applicatio…",
-      "who_can_apply": "Applications are submitted by a main applicant and one or more co-applicants. An application is prepared by a consortium, which includes other participants in addition to the applicants. Four categories of participants in a consortium are distinguished: Main applicant Co-applicant(s) Co-funder(s) Cooperation partner(s) All participants in the consortium must play an active role in formulating the research questions and in the design and implementation of the project.",
-      "details_published": true,
-      "restrictions": {
-        "invited_only": false,
-        "note": ""
-      },
-      "prerequisites": [
-        {
-          "kind": "matchmaking",
-          "mandatory": true,
-          "date": null,
-          "context": "For this Call for proposals, it is mandatory for main applicants to be present during the matchmaking."
-        }
-      ],
-      "first_seen": "2026-11-16"
+      "first_seen": "2026-11-30"
     },
     {
       "id": "archaeology-in-connection-from-discovery-site-to-impact",
@@ -1067,6 +875,27 @@
     }
   ],
   "recent_news": [
+    {
+      "title": "New KIC call ‘Navigating transitions’ now open for applications",
+      "url": "https://www.nwo.nl/en/news/new-kic-call-navigating-transitions-now-open-for-applications",
+      "date": "2026-12-22",
+      "summary": "The KIC call ‘Navigating Transitions’ is now open for applications. This call invites consortia of researchers...",
+      "pre_announcement": false
+    },
+    {
+      "title": "Vici round 2027 now open for pre-proposals",
+      "url": "https://www.nwo.nl/en/news/vici-round-2027-now-open-for-pre-proposals",
+      "date": "2026-12-22",
+      "summary": "Talented and creative researchers who are in the stage of consolidation and further development of their leadership...",
+      "pre_announcement": false
+    },
+    {
+      "title": "Sixteen innovative research projects receive grants through Open Competition Domain Science-M programme",
+      "url": "https://www.nwo.nl/en/news/sixteen-innovative-research-projects-receive-grants-through-open-competition-domain-science-m-programme",
+      "date": "2026-12-22",
+      "summary": "The NWO Science Board has approved sixteen grant applications in the Open Competition Domain Science-M programme. The...",
+      "pre_announcement": false
+    },
     {
       "title": "KIC call strengthens collaboration and upscaling in circular ecosystems",
       "url": "https://www.nwo.nl/en/news/kic-call-strengthens-collaboration-and-upscaling-in-circular-ecosystems",
@@ -1296,83 +1125,6 @@
       "url": "https://www.nwo.nl/en/news/kic-call-for-innovative-research-into-demersal-fishing-now-open",
       "date": "2026-12-07",
       "summary": "NWO and the Ministry of Agriculture, Fisheries, Food Security and Nature (LVVN) have launched the new KIC call...",
-      "pre_announcement": false
-    },
-    {
-      "title": "Pre-announcement: NWA call for collaborative learning in road and waterway management",
-      "url": "https://www.nwo.nl/en/news/pre-announcement-nwa-call-for-collaborative-learning-in-road-and-waterway-management",
-      "date": "2026-12-04",
-      "summary": "The Dutch road and waterway infrastructure faces a major renewal challenge, but suffers from a chronic shortage of staff...",
-      "pre_announcement": true
-    },
-    {
-      "title": "Over 4.7 million euros awarded for research into sustainable fisheries policy",
-      "url": "https://www.nwo.nl/en/news/over-47-million-euros-awarded-for-research-into-sustainable-fisheries-policy",
-      "date": "2026-12-04",
-      "summary": "Over 4.7 million euros have been awarded under the Dutch Research Agenda (NWA) call ‘Knowledge about unprotected species...",
-      "pre_announcement": false
-    },
-    {
-      "title": "Grants awarded to two new DeepNL projects in the “Opportunities for Integration and Impact” call",
-      "url": "https://www.nwo.nl/en/news/grants-awarded-to-two-new-deepnl-projects-in-the-opportunities-for-integration-and-impact-call",
-      "date": "2026-12-04",
-      "summary": "As part of the DeepNL top-up call ‘Opportunities for integration and impact’, a total of more than 100,000 euros has...",
-      "pre_announcement": false
-    },
-    {
-      "title": "14 Dutch projects awarded under Driving Urban Transitions 2025",
-      "url": "https://www.nwo.nl/en/news/14-dutch-projects-awarded-under-driving-urban-transitions-2025",
-      "date": "2026-12-03",
-      "summary": "Fourteen Dutch projects are set to get underway as part of the fourth Call of Driving Urban Transitions (DUT). The...",
-      "pre_announcement": false
-    },
-    {
-      "title": "Have your say on a new grant scheme for research in the Caribbean part of the Kingdom",
-      "url": "https://www.nwo.nl/en/news/have-your-say-on-a-new-grant-scheme-for-research-in-the-caribbean-part-of-the-kingdom",
-      "date": "2026-12-03",
-      "summary": "The Dutch Research Council (NWO) is currently developing the Open Competition Caribbean, a new grant scheme designed to...",
-      "pre_announcement": false
-    },
-    {
-      "title": "Publication of the National Roadmap LSRI 2026: Working together on the research infrastructure of the future",
-      "url": "https://www.nwo.nl/en/news/publication-of-the-national-roadmap-lsri-2026-working-together-on-the-research-infrastructure-of-the-future",
-      "date": "2026-12-02",
-      "summary": "Large-Scale Research Infrastructure (LSRI) comprises the facilities, data, collections, networks, equipment and digital...",
-      "pre_announcement": false
-    },
-    {
-      "title": "New platform SPARKHub helps scientists make their research greener",
-      "url": "https://www.nwo.nl/en/news/new-platform-sparkhub-helps-scientists-make-their-research-greener",
-      "date": "2026-12-01",
-      "summary": "Making scientific research more sustainable requires practical knowledge, resources and inspiration. Would you like to...",
-      "pre_announcement": false
-    },
-    {
-      "title": "Eight projects launch research into semiconductor and quantum technology",
-      "url": "https://www.nwo.nl/en/news/eight-projects-launch-research-into-semiconductor-and-quantum-technology",
-      "date": "2026-12-01",
-      "summary": "As part of the KIC call ‘Heterogeneous development solutions for semiconductors & upscaling of quantum technologies’...",
-      "pre_announcement": false
-    },
-    {
-      "title": "Pre-announcement: call for research into the large-scale application of metal powders as an energy carrier",
-      "url": "https://www.nwo.nl/en/news/pre-announcement-call-for-research-into-the-large-scale-application-of-metal-powders-as-an-energy-carrier",
-      "date": "2026-11-30",
-      "summary": "NWO is expected to launch the call ‘NWA Metal Power: Systemic and societal challenges in the large-scale adoption of...",
-      "pre_announcement": true
-    },
-    {
-      "title": "Two new members join NWO’s advisory council",
-      "url": "https://www.nwo.nl/en/news/two-new-members-join-nwos-advisory-council",
-      "date": "2026-11-30",
-      "summary": "Klaas Dijkhoff (former politician and entrepreneur) and Haroon Sheikh (philosopher) have recently joined NWO’s advisory...",
-      "pre_announcement": false
-    },
-    {
-      "title": "9 Take-off phase 1 projects awarded",
-      "url": "https://www.nwo.nl/en/news/9-take-off-phase-1-projects-awarded",
-      "date": "2026-11-30",
-      "summary": "Nine projects have been awarded funding within the Take-off phase 1 Feasibility Studies 2026. The Take-off programme...",
       "pre_announcement": false
     }
   ]
